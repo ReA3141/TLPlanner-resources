@@ -39382,6 +39382,9 @@
             "name": "ヒヨリ（水着）",
             "img": "standing/ヒヨリ（水着）.png",
             "icon": "face/ヒヨリ（水着）.png",
+            "card": {
+                "redrawWhileGauge": true
+            },
             "atk_attribute": "貫通",
             "def_attribute": "重装甲",
             "status": {
