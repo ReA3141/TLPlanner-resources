@@ -18,7 +18,10 @@
                 "balance": 1615,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 6,
@@ -279,7 +282,10 @@
                 "balance": 1400,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -532,7 +538,10 @@
                 "balance": 1384,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -809,7 +818,10 @@
                 "balance": 1224,
                 "urban": "C",
                 "outdoor": "C",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -1067,7 +1079,10 @@
                 "balance": 1436,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/asuna.png",
@@ -1411,7 +1426,10 @@
                 "balance": 1324,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/asuna_banny.png",
@@ -1695,7 +1713,10 @@
                 "balance": 0,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -1930,7 +1951,10 @@
                 "balance": 1188,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 850,
+                "block": false,
+                "weapon_type": "RG"
             },
             "goods": {
                 "img": "goods/alice.png",
@@ -2487,7 +2511,10 @@
                 "balance": 1988,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/aru.png",
@@ -2820,7 +2847,10 @@
                 "balance": 1976,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -3095,7 +3125,10 @@
                 "balance": 2056,
                 "urban": "C",
                 "outdoor": "C",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -3342,7 +3375,10 @@
                 "balance": 1784,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/iori_swim.png",
@@ -3677,7 +3713,10 @@
                 "balance": 1416,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -3919,7 +3958,10 @@
                 "balance": 1324,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -4194,7 +4236,10 @@
                 "balance": 1428,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/izumi.png",
@@ -4532,7 +4577,10 @@
                 "balance": 1344,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/izumi_swim.png",
@@ -4822,7 +4870,10 @@
                 "balance": 1908,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 7,
@@ -5073,7 +5124,10 @@
                 "balance": 2044,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/eimi.png",
@@ -5369,7 +5423,10 @@
                 "balance": 1008,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 15,
@@ -5683,7 +5740,10 @@
                 "balance": 2000,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/karin_banny.png",
@@ -6024,7 +6084,10 @@
                 "balance": 904,
                 "urban": "D",
                 "outdoor": "A",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -6302,7 +6365,10 @@
                 "balance": 1404,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 50,
@@ -6626,7 +6692,10 @@
                 "balance": 1948,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -6879,7 +6948,10 @@
                 "balance": 1980,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 20,
@@ -7162,7 +7234,10 @@
                 "balance": 1992,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/shun_child.png",
@@ -7481,7 +7556,10 @@
                 "balance": 1408,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/zyunko.png",
@@ -7771,7 +7849,10 @@
                 "balance": 1384,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/siroko.png",
@@ -8062,7 +8143,10 @@
                 "balance": 1316,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -8329,7 +8413,10 @@
                 "balance": 1416,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -8645,7 +8732,10 @@
                 "balance": 2016,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/sumire.png",
@@ -8937,7 +9027,10 @@
                 "balance": 1364,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/serika.png",
@@ -9236,7 +9329,10 @@
                 "balance": 980,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 6,
@@ -9501,7 +9597,10 @@
                 "balance": 1000,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 650,
+                "block": true,
+                "weapon_type": "GL"
             },
             "goods": {
                 "img": "goods/chise.png",
@@ -9793,7 +9892,10 @@
                 "balance": 988,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "GL"
             },
             "goods": {
                 "img": "goods/chise_swim.png",
@@ -10158,7 +10260,10 @@
                 "balance": 908,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 10,
@@ -10396,7 +10501,10 @@
                 "balance": 1268,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 32,
@@ -10675,7 +10783,10 @@
                 "balance": 1420,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 9,
@@ -10921,7 +11032,10 @@
                 "balance": 2052,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/turugi.png",
@@ -11204,7 +11318,10 @@
                 "balance": 2028,
                 "urban": "B",
                 "outdoor": "C",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 4,
@@ -11452,7 +11569,10 @@
                 "balance": 1900,
                 "urban": "C",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -11725,7 +11845,10 @@
                 "balance": 1100,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 35,
@@ -11967,7 +12090,10 @@
                 "balance": 1400,
                 "urban": "",
                 "outdoor": "",
-                "indoor": ""
+                "indoor": "",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "goods": {
                 "img": "goods/neru.png",
@@ -12527,7 +12653,10 @@
                 "balance": 1264,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 40,
@@ -12821,7 +12950,10 @@
                 "balance": 1408,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/nonomi.png",
@@ -13119,7 +13251,10 @@
                 "balance": 1392,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 50,
@@ -13434,7 +13569,10 @@
                 "balance": 2004,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/hasumi.png",
@@ -13708,7 +13846,10 @@
                 "balance": 2020,
                 "urban": "C",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 8,
@@ -13959,7 +14100,10 @@
                 "balance": 1944,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -14206,7 +14350,10 @@
                 "balance": 1404,
                 "urban": "S",
                 "outdoor": "C",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/hina.png",
@@ -14488,7 +14635,10 @@
                 "balance": 1364,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/hina_swim.png",
@@ -14817,7 +14967,10 @@
                 "balance": 984,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/hinata.png",
@@ -15161,7 +15314,10 @@
                 "balance": 1400,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -15430,7 +15586,10 @@
                 "balance": 1432,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 50,
@@ -15707,7 +15866,10 @@
                 "balance": 1980,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 12,
@@ -15968,7 +16130,10 @@
                 "balance": 1948,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/hosino.png",
@@ -16255,7 +16420,10 @@
                 "balance": 1824,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 8,
@@ -16559,7 +16727,10 @@
                 "balance": 1424,
                 "urban": "C",
                 "outdoor": "S",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 65,
@@ -16830,7 +17001,10 @@
                 "balance": 1264,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 20,
@@ -17090,7 +17264,10 @@
                 "balance": 988,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 850,
+                "block": true,
+                "weapon_type": "RL"
             },
             "goods": {
                 "img": "goods/misaki.png",
@@ -17393,7 +17570,10 @@
                 "balance": 1976,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/michiru.png",
@@ -17691,7 +17871,10 @@
                 "balance": 1972,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/midori.png",
@@ -18012,7 +18195,10 @@
                 "balance": 948,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/mimori.png",
@@ -18297,7 +18483,10 @@
                 "balance": 1272,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "goods": {
                 "img": "goods/miyako.png",
@@ -18611,7 +18800,10 @@
                 "balance": 1888,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/miyu.png",
@@ -18902,7 +19094,10 @@
                 "balance": 1404,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 45,
@@ -19154,7 +19349,10 @@
                 "balance": 1328,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 25,
@@ -19447,7 +19645,10 @@
                 "balance": 1436,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/momoi.png",
@@ -19785,7 +19986,10 @@
                 "balance": 1396,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "goods": {
                 "img": "goods/yuka.png",
@@ -20088,7 +20292,10 @@
                 "balance": 976,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "GL"
             },
             "goods": {
                 "img": "goods/yuzu.png",
@@ -20393,7 +20600,10 @@
                 "balance": 1976,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/wakamo.png",
@@ -20708,7 +20918,10 @@
                 "balance": 1968,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/wakamo_swim.png",
@@ -21282,7 +21495,10 @@
                 "balance": 1372,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/saori.png",
@@ -21650,7 +21866,10 @@
                 "balance": 1388,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 40,
@@ -21927,7 +22146,10 @@
                 "balance": 1264,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -22173,7 +22395,10 @@
                 "balance": 944,
                 "urban": "B",
                 "outdoor": "C",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 850,
+                "block": false,
+                "weapon_type": "MT"
             },
             "dps": {
                 "hit": 1,
@@ -22444,7 +22669,10 @@
                 "balance": 1384,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 70,
@@ -22692,7 +22920,10 @@
                 "balance": 988,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 16,
@@ -22948,7 +23179,10 @@
                 "balance": 1284,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 25,
@@ -23206,7 +23440,10 @@
                 "balance": 904,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 9,
@@ -23447,7 +23684,10 @@
                 "balance": 1384,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 850,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 70,
@@ -23707,7 +23947,10 @@
                 "balance": 940,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "GL"
             },
             "dps": {
                 "hit": 6,
@@ -23982,7 +24225,10 @@
                 "balance": 1268,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -24272,7 +24518,10 @@
                 "balance": 1908,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -24541,7 +24790,10 @@
                 "balance": 1368,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -24797,7 +25049,10 @@
                 "balance": 1816,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 5,
@@ -25146,7 +25401,10 @@
                 "balance": 1376,
                 "urban": "D",
                 "outdoor": "A",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 25,
@@ -25466,7 +25724,10 @@
                 "balance": 1336,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": false,
+                "weapon_type": "FT"
             },
             "dps": {
                 "hit": 50,
@@ -25764,7 +26025,10 @@
                 "balance": 1396,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 20,
@@ -26043,7 +26307,10 @@
                 "balance": 1388,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/toki.png",
@@ -26709,7 +26976,10 @@
                 "balance": 1332,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/koyuki.png",
@@ -27145,7 +27415,10 @@
                 "balance": 948,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 15,
@@ -27407,7 +27680,10 @@
                 "balance": 1388,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/kaho.png",
@@ -27720,7 +27996,10 @@
                 "balance": 1384,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 850,
+                "block": false,
+                "weapon_type": "RG"
             },
             "goods": {
                 "img": "goods/alice_maid.png",
@@ -28044,7 +28323,10 @@
                 "balance": 1384,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -28328,7 +28610,10 @@
                 "balance": 1812,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 8,
@@ -28611,7 +28896,10 @@
                 "balance": 1316,
                 "urban": "C",
                 "outdoor": "C",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 20,
@@ -28886,7 +29174,10 @@
                 "balance": 952,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 20,
@@ -29256,7 +29547,10 @@
                 "balance": 1340,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 30,
@@ -29508,7 +29802,10 @@
                 "balance": 1324,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 30,
@@ -29833,7 +30130,10 @@
                 "balance": 1800,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -30080,7 +30380,10 @@
                 "balance": 1888,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -30330,7 +30633,10 @@
                 "balance": 1396,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -30638,7 +30944,10 @@
                 "balance": 916,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 1,
@@ -30928,7 +31237,10 @@
                 "balance": 984,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 850,
+                "block": true,
+                "weapon_type": "RL"
             },
             "goods": {
                 "img": "goods/momizi.png",
@@ -31213,7 +31525,10 @@
                 "balance": 1392,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 25,
@@ -31478,7 +31793,10 @@
                 "balance": 1380,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 20,
@@ -31729,7 +32047,10 @@
                 "balance": 956,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 8,
@@ -31995,7 +32316,10 @@
                 "balance": 1336,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 30,
@@ -32256,7 +32580,10 @@
                 "balance": 908,
                 "urban": "S",
                 "outdoor": "C",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -32537,7 +32864,10 @@
                 "balance": 1988,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": false,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -32822,7 +33152,10 @@
                 "balance": 1976,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/renge.png",
@@ -33132,7 +33465,10 @@
                 "balance": 1892,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -33460,7 +33796,10 @@
                 "balance": 944,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 20,
@@ -33715,7 +34054,10 @@
                 "balance": 1376,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 10,
@@ -33978,7 +34320,10 @@
                 "balance": 900,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 8,
@@ -34246,7 +34591,10 @@
                 "balance": 1324,
                 "urban": "C",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -34537,7 +34885,10 @@
                 "balance": 1372,
                 "urban": "D",
                 "outdoor": "A",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "dps": {
                 "hit": 49,
@@ -34944,7 +35295,10 @@
                 "balance": 1980,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -35189,7 +35543,10 @@
                 "balance": 998,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 15,
@@ -35441,7 +35798,10 @@
                 "balance": 1396,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/umika.png",
@@ -35795,7 +36155,10 @@
                 "balance": 1340,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": false,
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/kazusa_band.png",
@@ -36133,7 +36496,10 @@
                 "balance": 1384,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -36408,7 +36774,10 @@
                 "balance": 350,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -36694,7 +37063,10 @@
                 "balance": 1320,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/kirara.png",
@@ -37023,7 +37395,10 @@
                 "balance": 1384,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -37310,7 +37685,10 @@
                 "balance": 1992,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -37556,7 +37934,10 @@
                 "balance": 904,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -37806,7 +38187,10 @@
                 "balance": 916,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 16,
@@ -38092,7 +38476,10 @@
                 "balance": 1380,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -38472,7 +38859,10 @@
                 "balance": 1992,
                 "urban": "A",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 8,
@@ -38749,7 +39139,10 @@
                 "balance": 1992,
                 "urban": "A",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 30,
@@ -39092,7 +39485,10 @@
                 "balance": 1332,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -39398,7 +39794,10 @@
                 "balance": 1984,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -39661,7 +40060,10 @@
                 "balance": 1320,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 20,
@@ -39953,7 +40355,10 @@
                 "balance": 1336,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -40219,7 +40624,10 @@
                 "balance": 1396,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 25,
@@ -40483,7 +40891,10 @@
                 "balance": 904,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 9,
@@ -40744,7 +41155,10 @@
                 "balance": 1656,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 5,
@@ -41373,7 +41787,10 @@
                 "balance": 1372,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -41618,7 +42035,10 @@
                 "balance": 1324,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 27,
@@ -41875,7 +42295,10 @@
                 "balance": 952,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 17,
@@ -42196,7 +42619,10 @@
                 "balance": 952,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 8,
@@ -42448,7 +42874,10 @@
                 "balance": 1420,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -42683,7 +43112,10 @@
                 "balance": 1288,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 60,
@@ -43054,7 +43486,10 @@
                 "balance": 972,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "GL"
             },
             "dps": {
                 "hit": 1,
@@ -43314,7 +43749,10 @@
                 "balance": 1832,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 3,
@@ -43587,7 +44025,10 @@
                 "balance": 984,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 850,
+                "block": true,
+                "weapon_type": "RL"
             },
             "dps": {
                 "hit": 1,
@@ -43858,7 +44299,10 @@
                 "balance": 1327,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -44308,7 +44752,10 @@
                 "balance": 932,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 6,
@@ -44602,7 +45049,10 @@
                 "balance": 920,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 6,
@@ -44869,7 +45319,10 @@
                 "balance": 1724,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 6,
@@ -45132,7 +45585,10 @@
                 "balance": 1964,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": false,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -45386,7 +45842,10 @@
                 "balance": 1372,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -45636,7 +46095,10 @@
                 "balance": 1988,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -45901,7 +46363,10 @@
                 "balance": 1976,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -46208,7 +46673,10 @@
                 "balance": 948,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 8,
@@ -46468,7 +46936,10 @@
                 "balance": 1900,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -46745,7 +47216,10 @@
                 "balance": 1360,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 25,
@@ -47275,7 +47749,10 @@
                 "balance": 1900,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -47543,7 +48020,10 @@
                 "balance": 1900,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 1,
@@ -47823,7 +48303,10 @@
                 "balance": 1900,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -48086,7 +48569,10 @@
                 "balance": 916,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 20,
@@ -48358,7 +48844,10 @@
                 "balance": 1332,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -48629,7 +49118,10 @@
                 "balance": 1752,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 5,
@@ -49305,7 +49797,10 @@
                 "balance": 1280,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -49583,7 +50078,10 @@
                 "balance": 908,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -49865,7 +50363,10 @@
                 "balance": 1392,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 32,
@@ -50106,7 +50607,10 @@
                 "balance": 980,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -50371,7 +50875,10 @@
                 "balance": 1372,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 20,
@@ -50896,7 +51403,10 @@
                 "balance": 1384,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 850,
+                "block": false,
+                "weapon_type": "RG"
             },
             "dps": {
                 "hit": 5,
@@ -51171,7 +51681,10 @@
                 "balance": 1384,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "range": 750,
+                "block": false,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -51426,7 +51939,10 @@
                 "balance": 912,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "C"
+                "indoor": "C",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 45,
@@ -51740,7 +52256,10 @@
                 "balance": 1988,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 5,
@@ -52034,7 +52553,10 @@
                 "balance": 940,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -52315,7 +52837,10 @@
                 "balance": 1976,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 6,
@@ -52609,7 +53134,10 @@
                 "balance": 1328,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 25,
@@ -52973,7 +53501,10 @@
                 "balance": 1984,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -53258,7 +53789,10 @@
                 "balance": 1948,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 450,
+                "block": false,
+                "weapon_type": "SG"
             },
             "dps": {
                 "hit": 8,
@@ -53511,7 +54045,10 @@
                 "balance": 2016,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 750,
+                "block": false,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -53765,7 +54302,10 @@
                 "balance": 1344,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 450,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 15,
@@ -54149,7 +54689,10 @@
                 "balance": 1980,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 10,
@@ -54519,7 +55062,10 @@
                 "balance": 1980,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 5,
@@ -54981,7 +55527,10 @@
                 "balance": 1860,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 750,
+                "block": true,
+                "weapon_type": "SR"
             },
             "dps": {
                 "hit": 6,
@@ -55291,7 +55840,10 @@
                 "balance": 928,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 550,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 10,
@@ -55600,7 +56152,10 @@
                 "balance": 980,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "range": 650,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 8,
@@ -55878,7 +56433,10 @@
                 "balance": 1344,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -56289,7 +56847,10 @@
                 "balance": 1328,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 350,
+                "block": true,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -56566,7 +57127,10 @@
                 "balance": 984,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": true,
+                "weapon_type": "HG"
             },
             "dps": {
                 "hit": 5,
@@ -56898,7 +57462,10 @@
                 "balance": 1356,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 24,
@@ -57205,7 +57772,10 @@
                 "balance": 1260,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
             },
             "dps": {
                 "hit": 15,
@@ -57471,7 +58041,10 @@
                 "balance": 1312,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "range": 350,
+                "block": true,
+                "weapon_type": "SMG"
             },
             "dps": {
                 "hit": 40,
@@ -57812,7 +58385,8 @@
                 "balance": 1615,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -58065,7 +58639,8 @@
                 "balance": 1086,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -58305,7 +58880,8 @@
                 "balance": 1178,
                 "urban": "D",
                 "outdoor": "A",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/ayane.png",
@@ -58565,7 +59141,8 @@
                 "balance": 2194,
                 "urban": "C",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -58835,7 +59412,8 @@
                 "balance": 2309,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/iroha.png",
@@ -59120,7 +59698,8 @@
                 "balance": 1638,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "SMG"
             },
             "goods": {
                 "img": "goods/utaha.png",
@@ -59422,7 +60001,8 @@
                 "balance": 1090,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/kaede.png",
@@ -59683,7 +60263,8 @@
                 "balance": 2364,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -59944,7 +60525,8 @@
                 "balance": 1145,
                 "urban": "A",
                 "outdoor": "C",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -60190,7 +60772,8 @@
                 "balance": 1582,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MG"
             },
             "goods": {
                 "img": "goods/saki.png",
@@ -60525,7 +61108,8 @@
                 "balance": 1168,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -60779,7 +61363,8 @@
                 "balance": 1090,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/saya_private.png",
@@ -61082,7 +61667,8 @@
                 "balance": 2286,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SG"
             },
             "goods": {
                 "img": "goods/sizuko.png",
@@ -61378,7 +61964,8 @@
                 "balance": 2093,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -61604,7 +62191,8 @@
                 "balance": 1578,
                 "urban": "C",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -61830,7 +62418,8 @@
                 "balance": 2263,
                 "urban": "C",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -62056,7 +62645,8 @@
                 "balance": 1053,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "GL"
             },
             "limit": {
                 "atk": [
@@ -62297,7 +62887,8 @@
                 "balance": 1463,
                 "urban": "C",
                 "outdoor": "C",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -62547,7 +63138,8 @@
                 "balance": 1596,
                 "urban": "A",
                 "outdoor": "C",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -62773,7 +63365,8 @@
                 "balance": 1136,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/cherino_bath.png",
@@ -63072,7 +63665,8 @@
                 "balance": 1155,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/tinatu.png",
@@ -63347,7 +63941,8 @@
                 "balance": 1587,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -63587,7 +64182,8 @@
                 "balance": 1628,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -63833,7 +64429,8 @@
                 "balance": 1472,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -64059,7 +64656,8 @@
                 "balance": 1647,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -64286,7 +64884,8 @@
                 "balance": 1628,
                 "urban": "A",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/hanako.png",
@@ -64560,7 +65159,8 @@
                 "balance": 1573,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/hare.png",
@@ -64830,7 +65430,8 @@
                 "balance": 1141,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MT"
             },
             "goods": {
                 "img": "goods/hibiki.png",
@@ -65256,7 +65857,8 @@
                 "balance": 1546,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/hihumi_swim.png",
@@ -65570,7 +66172,8 @@
                 "balance": 2171,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -65845,7 +66448,8 @@
                 "balance": 1638,
                 "urban": "A",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -66071,7 +66675,8 @@
                 "balance": 2300,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/masiro.png",
@@ -66372,7 +66977,8 @@
                 "balance": 2024,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -66613,7 +67219,8 @@
                 "balance": 1086,
                 "urban": "D",
                 "outdoor": "A",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/mary.png",
@@ -66896,7 +67503,8 @@
                 "balance": 1040,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "GL"
             },
             "limit": {
                 "atk": [
@@ -67137,7 +67745,8 @@
                 "balance": 1596,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/yosimi.png",
@@ -67441,7 +68050,8 @@
                 "balance": 1136,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "goods": {
                 "img": "goods/moe.png",
@@ -67781,7 +68391,8 @@
                 "balance": 1141,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -68014,7 +68625,8 @@
                 "balance": 1201,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -68260,7 +68872,8 @@
                 "balance": 1463,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "goods": {
                 "img": "goods/hanae_christmas.png",
@@ -68547,7 +69160,8 @@
                 "balance": 1477,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -68784,7 +69398,8 @@
                 "balance": 1081,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -69050,7 +69665,8 @@
                 "balance": 1132,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -69312,7 +69928,8 @@
                 "balance": 2084,
                 "urban": "C",
                 "outdoor": "S",
-                "indoor": "C"
+                "indoor": "C",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -69567,7 +70184,8 @@
                 "balance": 1095,
                 "urban": "B",
                 "outdoor": "C",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "GL"
             },
             "limit": {
                 "atk": [
@@ -69814,7 +70432,8 @@
                 "balance": 1592,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -70057,7 +70676,8 @@
                 "balance": 2277,
                 "urban": "C",
                 "outdoor": "B",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -70297,7 +70917,8 @@
                 "balance": 1582,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -70553,7 +71174,8 @@
                 "balance": 1145,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -70828,7 +71450,8 @@
                 "balance": 1040,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -71054,7 +71677,8 @@
                 "balance": 2111,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SR"
             },
             "goods": {
                 "img": "goods/haruna_uni.png",
@@ -71352,7 +71976,8 @@
                 "balance": 1040,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "GL"
             },
             "limit": {
                 "atk": [
@@ -71579,7 +72204,8 @@
                 "balance": 1582,
                 "urban": "C",
                 "outdoor": "A",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -71808,7 +72434,8 @@
                 "balance": 2088,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -72046,7 +72673,8 @@
                 "balance": 2162,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -72371,7 +72999,8 @@
                 "balance": 1454,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -72612,7 +73241,8 @@
                 "balance": 1458,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -72855,7 +73485,8 @@
                 "balance": 1518,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -73089,7 +73720,8 @@
                 "balance": 2272,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -73371,7 +74003,8 @@
                 "balance": 1053,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -73597,7 +74230,8 @@
                 "balance": 1477,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -73823,7 +74457,8 @@
                 "balance": 2111,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -74067,7 +74702,8 @@
                 "balance": 1449,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -74293,7 +74929,8 @@
                 "balance": 1132,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -74555,7 +75192,8 @@
                 "balance": 2240,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -74855,7 +75493,8 @@
                 "balance": 1201,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -75116,7 +75755,8 @@
                 "balance": 1578,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MG"
             },
             "limit": {
                 "atk": [
@@ -75349,7 +75989,8 @@
                 "balance": 1444,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MG"
             },
             "limit": {
                 "atk": [
@@ -75587,7 +76228,8 @@
                 "balance": 2125,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -75829,7 +76471,8 @@
                 "balance": 1573,
                 "urban": "D",
                 "outdoor": "S",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MG"
             },
             "limit": {
                 "atk": [
@@ -76083,7 +76726,8 @@
                 "balance": 1104,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -76385,7 +77029,8 @@
                 "balance": 2167,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SR"
             },
             "limit": {
                 "atk": [
@@ -76625,7 +77270,8 @@
                 "balance": 1569,
                 "urban": "A",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -76927,7 +77573,8 @@
                 "balance": 1081,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -77204,7 +77851,8 @@
                 "balance": 1527,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SMG"
             },
             "limit": {
                 "atk": [
@@ -77449,7 +78097,8 @@
                 "balance": 2148,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -77716,7 +78365,8 @@
                 "balance": 1067,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -77967,7 +78617,8 @@
                 "balance": 1081,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "RL"
             },
             "limit": {
                 "atk": [
@@ -78235,7 +78886,8 @@
                 "balance": 2157,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -78478,7 +79130,8 @@
                 "balance": 1040,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -78737,7 +79390,8 @@
                 "balance": 1090,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "A"
+                "indoor": "A",
+                "weapon_type": "GL"
             },
             "limit": {
                 "atk": [
@@ -78993,7 +79647,8 @@
                 "balance": 1504,
                 "urban": "S",
                 "outdoor": "D",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "MG"
             },
             "limit": {
                 "atk": [
@@ -79248,7 +79903,8 @@
                 "balance": 1113,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -79500,7 +80156,8 @@
                 "balance": 2185,
                 "urban": "S",
                 "outdoor": "B",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -79735,7 +80392,8 @@
                 "balance": 1500,
                 "urban": "B",
                 "outdoor": "S",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "MG"
             },
             "limit": {
                 "atk": [
@@ -79986,7 +80644,8 @@
                 "balance": 1550,
                 "urban": "B",
                 "outdoor": "A",
-                "indoor": "C"
+                "indoor": "C",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -80230,7 +80889,8 @@
                 "balance": 1647,
                 "urban": "S",
                 "outdoor": "A",
-                "indoor": "D"
+                "indoor": "D",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -80682,7 +81342,8 @@
                 "balance": 1076,
                 "urban": "D",
                 "outdoor": "B",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -80978,7 +81639,8 @@
                 "balance": 1122,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [
@@ -81216,7 +81878,8 @@
                 "balance": 1555,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "AR"
             },
             "limit": {
                 "atk": [
@@ -81470,7 +82133,8 @@
                 "balance": 2305,
                 "urban": "B",
                 "outdoor": "B",
-                "indoor": "B"
+                "indoor": "B",
+                "weapon_type": "SG"
             },
             "limit": {
                 "atk": [
@@ -81730,7 +82394,8 @@
                 "balance": 1104,
                 "urban": "B",
                 "outdoor": "D",
-                "indoor": "S"
+                "indoor": "S",
+                "weapon_type": "HG"
             },
             "limit": {
                 "atk": [

@@ -17,6 +17,32 @@
                 "isShared": false,
                 "reflectToRepresentative": false
             },
+            "aaStart": {
+                "battle": {
+                    "0": [
+                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.5 },
+                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.5 },
+                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.1 },
+                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 5.2 },
+                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 6.333 },
+                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.733 },
+                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.3 },
+                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 4.333 },
+                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 5.367 },
+                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 4.6 },
+                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 4.433 },
+                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 4.633 },
+                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 3.9 },
+                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.167 },
+                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 3.933 },
+                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 4 },
+                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 3.867 },
+                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.1 },
+                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 4.633 },
+                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 7.3 }
+                    ]
+                }
+            },
             "difficulty": {
                 "NORMAL": {
                     "HP": 300000,
