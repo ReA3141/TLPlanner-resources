@@ -4823,6 +4823,33 @@
                     "damage_regist": 0,
                     "GGauge": 400000,
                     "GTime": 15,
+                    "repentanceClearMax": 4,
+                    "debuffCountBands": [
+                        {
+                            "max": 1,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 3,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 5,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 7,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -4909,6 +4936,33 @@
                     "damage_regist": 0,
                     "GGauge": 1200000,
                     "GTime": 15,
+                    "repentanceClearMax": 4,
+                    "debuffCountBands": [
+                        {
+                            "max": 1,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 3,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 5,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 7,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -4995,6 +5049,33 @@
                     "damage_regist": 0,
                     "GGauge": 2400000,
                     "GTime": 15,
+                    "repentanceClearMax": 4,
+                    "debuffCountBands": [
+                        {
+                            "max": 1,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 3,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 5,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 7,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -5081,6 +5162,33 @@
                     "damage_regist": 0,
                     "GGauge": 4000000,
                     "GTime": 15,
+                    "repentanceClearMax": 4,
+                    "debuffCountBands": [
+                        {
+                            "max": 1,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 3,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 5,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 7,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -5167,6 +5275,33 @@
                     "damage_regist": 0,
                     "GGauge": 16000000,
                     "GTime": 15,
+                    "repentanceClearMax": 4,
+                    "debuffCountBands": [
+                        {
+                            "max": 1,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 3,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 5,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 7,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -5253,6 +5388,33 @@
                     "damage_regist": 0,
                     "GGauge": 42000000,
                     "GTime": 15,
+                    "repentanceClearMax": 5,
+                    "debuffCountBands": [
+                        {
+                            "max": 2,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 4,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 6,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 8,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -5339,6 +5501,33 @@
                     "damage_regist": 0,
                     "GGauge": 66000000,
                     "GTime": 15,
+                    "repentanceClearMax": 6,
+                    "debuffCountBands": [
+                        {
+                            "max": 3,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 5,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 7,
+                            "icon": "safe",
+                            "damageUp": 200
+                        },
+                        {
+                            "max": 9,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
@@ -5425,6 +5614,33 @@
                     "damage_regist": 0,
                     "GGauge": 375000000,
                     "GTime": 15,
+                    "repentanceClearMax": 6,
+                    "debuffCountBands": [
+                        {
+                            "max": 3,
+                            "icon": "danger",
+                            "damageUp": 0
+                        },
+                        {
+                            "max": 5,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "max": 7,
+                            "icon": "safe",
+                            "damageUp": 250
+                        },
+                        {
+                            "max": 9,
+                            "icon": "alert",
+                            "damageUp": 100
+                        },
+                        {
+                            "icon": "danger",
+                            "damageUp": 0
+                        }
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "聖者の囁き",
