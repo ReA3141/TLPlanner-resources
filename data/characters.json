@@ -56571,9 +56571,9 @@
             "dps": {
                 "hit": 5,
                 "hits": 1,
-                "delay": 60,
-                "reload": 56,
-                "beforeTime": 127
+                "delay": 94,
+                "reload": 70,
+                "beforeTime": 148
             },
             "limit": {
                 "atk": [
@@ -57210,9 +57210,9 @@
             "dps": {
                 "hit": 15,
                 "hits": 3,
-                "delay": 95,
+                "delay": 94,
                 "reload": 94,
-                "beforeTime": 188
+                "beforeTime": 177
             },
             "limit": {
                 "atk": [
@@ -57477,7 +57477,7 @@
                 "hit": 40,
                 "hits": 5,
                 "delay": 93,
-                "reload": 74,
+                "reload": 0,
                 "beforeTime": 168
             },
             "limit": {
