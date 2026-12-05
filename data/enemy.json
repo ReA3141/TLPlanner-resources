@@ -5,7 +5,7 @@
             "name": "ビナー",
             "img": "enemy/binner.png",
             "icon": "enemy/binner_icon.png",
-            "time": 240000,
+            "time": 180000,
             "atk_attribute": "貫通",
             "terr": [
                 "urban",
@@ -20,27 +20,132 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.5 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.333 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.5 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.1 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 5.2 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 6.333 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.733 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.3 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 4.333 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 5.367 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 4.6 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 4.433 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 4.633 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 3.9 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.167 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 3.933 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 4 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 3.867 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.1 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 4.633 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 7.3 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.5
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.333
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.5
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.1
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 5.2
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.333
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.733
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 6.3
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 4.333
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 4.6
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 4.433
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.633
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 3.9
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.167
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 3.933
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 4
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 3.867
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.1
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 4.633
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 7.3
+                        }
                     ]
                 }
             },
@@ -825,75 +930,390 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 8.1 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 7.967 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 8.133 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 7.767 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 7.733 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 7.467 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 8.867 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 7.433 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 6.367 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 7.867 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 7.1 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 6.933 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 7.1 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 6.733 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 7.267 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 6.867 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 6.933 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 5.733 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 5.933 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 7.5 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 10.1 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 8.1
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.967
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 8.133
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7.767
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.733
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7.467
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 8.867
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 7.433
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.867
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 7.1
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.933
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.1
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 6.733
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.267
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 6.867
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 6.933
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 5.733
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.933
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 7.5
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 10.1
+                        }
                     ],
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.567 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.4 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.533 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.167 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 6.267 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 5.967 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.4 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 5.967 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 5.2 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.267 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.5 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.367 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.533 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 5.133 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.7 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.3 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.367 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 4.467 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.667 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 6.2 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.8 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.567
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.4
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.533
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.167
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.267
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.967
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.4
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 5.967
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.2
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.267
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.533
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 5.133
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.7
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.3
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 4.467
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.667
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 6.2
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.8
+                        }
                     ]
                 },
                 "transition": {
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 11.233 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 10.833 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 10.967 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 10.6 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 10.534 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 10.266 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 10.666 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 10.233 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 9.5 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 10.7 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 9.933 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 9.8 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 9.967 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 9.566 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 10.1 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 9.7 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 9.767 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 9.9 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 8.8 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 10.367 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 14.933 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 11.233
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 10.833
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 10.967
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 10.6
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 10.534
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 10.266
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 10.666
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 10.233
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 9.5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 10.7
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 9.933
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 9.8
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 9.967
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 9.566
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 10.1
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 9.7
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 9.767
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 9.9
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 8.8
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 10.367
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 14.933
+                        }
                     ]
                 }
             },
@@ -1311,27 +1731,132 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 7.733 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 7.6 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.667 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.3 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 6.2 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 5.9 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.333 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 5.9 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 6.367 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.167 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.433 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.3 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.467 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 5.467 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 6.1 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.1 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.133 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 5.1 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 5.3 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 5.833 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.467 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.733
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.6
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.667
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.3
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.2
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.9
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.333
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 5.9
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.167
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.433
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.3
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.467
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 5.467
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 6.1
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.1
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.133
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 5.1
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.3
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 5.833
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.467
+                        }
                     ]
                 }
             },
@@ -1966,75 +2491,390 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 7.967 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.733 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.967 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.633 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 7.2 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 6.3 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.7 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.267 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 6.333 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.633 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.733 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.633 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.767 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 5.467 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 6 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.633 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.7 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 4.633 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.833 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 6.367 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.967 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.967
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.733
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.967
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.633
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.2
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.7
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 6.267
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.333
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.633
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.733
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.633
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.767
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 5.467
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 6
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.633
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.7
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 4.633
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.833
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 6.367
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.967
+                        }
                     ],
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.833 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.7 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.833 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.433 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 7.167 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 6.867 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 7.3 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.867 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 5.433 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.4 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.633 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.5 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.667 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 5.467 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 6.233 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.267 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.367 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 5.233 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 5.433 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 5.933 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.533 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.833
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.7
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.833
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.433
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.167
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.867
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 7.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 6.867
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.433
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.4
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.633
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.667
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 5.467
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 6.233
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.267
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 5.233
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.433
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 5.933
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.533
+                        }
                     ]
                 },
                 "transition": {
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 11.733 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 11.067 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 11.167 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 10.933 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 11.401 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 11.133 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 11.533 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 11.1 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 9.8 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 10.834 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 10.067 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 9.934 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 10.1 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 9.967 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 10.633 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 9.633 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 9.701 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 10.968 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 9.867 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 10.333 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 14.934 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 11.733
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 11.067
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 11.167
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 10.933
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 11.401
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 11.133
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 11.533
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 11.1
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 9.8
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 10.834
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 10.067
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 9.934
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 10.1
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 9.967
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 10.633
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 9.633
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 9.701
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 10.968
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 9.867
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 10.333
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 14.934
+                        }
                     ]
                 }
             },
@@ -2598,27 +3438,132 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 4.5 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 4.333 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 4.467 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 4.133 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 4.2 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 4.933 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 4.333 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 3.9 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 3.5 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 4.267 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 3.533 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 3.367 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 3.533 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 3.133 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 3.667 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 3.267 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 3.333 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 2.167 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 2.367 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 3.9 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 6.5 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 4.5
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 4.333
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 4.467
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 4.133
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 4.2
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 4.933
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 4.333
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 3.9
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 3.5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 4.267
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 3.533
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 3.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 3.533
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 3.133
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 3.667
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 3.267
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 3.333
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 2.167
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 2.367
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 3.9
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 6.5
+                        }
                     ]
                 }
             },
@@ -5018,27 +5963,132 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 5.433 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 7.8 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 5.4 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 5.033 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 5.033 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 4.767 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 5.167 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 4.733 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 4.733 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 5.567 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 4.8 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 4.667 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 4.833 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 4.5 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.667 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.5 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.067 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 4.367 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.6 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 6.4 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.767 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 5.433
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.8
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 5.4
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.033
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 5.033
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 4.767
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 5.167
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 4.733
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 4.733
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 5.567
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 4.8
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 4.667
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.833
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 4.5
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.667
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.5
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.067
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 4.367
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.6
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 6.4
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.767
+                        }
                     ]
                 }
             },
@@ -5977,75 +7027,390 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.333 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.167 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.3 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.067 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 5.933 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 5.633 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.067 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 5.633 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 5.067 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.033 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.267 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.167 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.333 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 4.933 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.367 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 4.933 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.033 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 3.833 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.067 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 5.6 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.2 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.333
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.167
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.3
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.067
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 5.933
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.633
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.067
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 5.633
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.067
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.033
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.267
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.167
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.333
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 4.933
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 4.933
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.033
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 3.833
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.067
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 5.6
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.2
+                        }
                     ],
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.567 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6.4 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.533 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 6.233 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 6.167 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 5.967 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 6.3 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 5.867 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 5.067 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 6.133 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.367 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5.067 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.4 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 5.033 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.467 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 5.067 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.133 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 3.933 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.167 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 5.7 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.367 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.567
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.4
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.533
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 6.233
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.167
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.967
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 5.867
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.067
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6.133
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5.067
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.4
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 5.033
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.467
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 5.067
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.133
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 3.933
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.167
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 5.7
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.367
+                        }
                     ]
                 },
                 "transition": {
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 10.633 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 9.434 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 9.567 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 9.367 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 9.167 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 8.934 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 9.3 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 8.867 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 8.066 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 9.133 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 8.4 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 8.233 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 8.4 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 8.034 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 8.467 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 8.067 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 8.133 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 8.267 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 7.167 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 8.7 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 13.3 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 10.633
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 9.434
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 9.567
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 9.367
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 9.167
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 8.934
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 9.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 8.867
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 8.066
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 9.133
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 8.4
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 8.233
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 8.4
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 8.034
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 8.467
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 8.067
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 8.133
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 8.267
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.167
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 8.7
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 13.3
+                        }
                     ]
                 }
             },
@@ -6295,27 +7660,132 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 6.1 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 6 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 6.133 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 5.867 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 5.8 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 5.533 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 5.933 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 5.5 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 4.933 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 5.9 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 5.167 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 5 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 5.2 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 4.8 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 5.367 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 4.933 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 5.033 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 3.933 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 4.133 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 5.667 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 8.3 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 6.1
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 6
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 6.133
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.867
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 5.8
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 5.533
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 5.933
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 5.5
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 4.933
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 5.9
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 5.167
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.2
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 4.8
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 5.367
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 4.933
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 5.033
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 3.933
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 4.133
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 5.667
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 8.3
+                        }
                     ]
                 }
             },
@@ -7045,121 +8515,646 @@
             "aaStart": {
                 "battle": {
                     "0": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 10.8 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 10.433 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 10.567 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 10.233 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 10.3 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 10.033 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 10.467 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 10 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 8.4 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 10.367 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 9.6 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 9.467 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 9.633 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 9.233 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 9.8 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 9.4 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 9.467 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 8.267 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 8.467 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 10 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 12.633 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 10.8
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 10.433
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 10.567
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 10.233
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 10.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 10.033
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 10.467
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 10
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 8.4
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 10.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 9.6
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 9.467
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 9.633
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 9.233
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 9.8
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 9.4
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 9.467
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 8.267
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 8.467
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 10
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 12.633
+                        }
                     ],
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 7.6 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 7.467 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 7.233 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 7.6 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 7.3 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 7 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 7.433 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.967 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 6.967 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 7.767 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 7 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 6.867 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 7.033 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 6.7 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 7.633 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 7.2 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 7.267 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 7.1 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 7.3 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 8.833 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 11.433 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.6
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.467
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 7.233
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7.6
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 7.433
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 6.967
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.967
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.767
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 7
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.867
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.033
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 6.7
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.633
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 7.2
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 7.267
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 7.1
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.3
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 8.833
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 11.433
+                        }
                     ],
                     "2": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 7.6 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 7.467 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 7.233 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 7.6 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 7.3 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 7 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 7.433 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 6.967 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 6.967 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 7.767 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 7 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 6.867 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 7.033 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 6.7 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 7.633 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 7.2 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 7.267 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 7.1 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 7.3 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 8.833 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 11.433 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.6
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.467
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 7.233
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7.6
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 7.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 7
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 7.433
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 6.967
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.967
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 7.767
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 7
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 6.867
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.033
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 6.7
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.633
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 7.2
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 7.267
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 7.1
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 7.3
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 8.833
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 11.433
+                        }
                     ]
                 },
                 "transition": {
                     "1": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 14.034 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 13.9 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 13.6 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 13.834 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 13.233 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 13.4 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 13.8 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 13.367 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 12.5 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 13.633 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 13.034 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 12.467 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 13.7 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 12.734 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 13.933 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 11.7 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 13.933 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 13.934 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 12.833 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 14.667 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 20.267 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 14.034
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 13.9
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 13.6
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 13.834
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 13.233
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 13.4
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 13.8
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 13.367
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 12.5
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 13.633
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 13.034
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 12.467
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 13.7
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 12.734
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 13.933
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 11.7
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 13.933
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 13.934
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 12.833
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 14.667
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 20.267
+                        }
                     ],
                     "2": [
-                        { "range": 350, "block": true, "weaponType": "SMG", "seconds": 14.934 },
-                        { "range": 350, "block": true, "weaponType": "AR", "seconds": 15.067 },
-                        { "range": 350, "block": false, "weaponType": "SMG", "seconds": 14.034 },
-                        { "range": 350, "block": false, "weaponType": "SG", "seconds": 14.867 },
-                        { "range": 450, "block": true, "weaponType": "SMG", "seconds": 14.567 },
-                        { "range": 450, "block": false, "weaponType": "SG", "seconds": 14.3 },
-                        { "range": 450, "block": false, "weaponType": "SMG", "seconds": 14.733 },
-                        { "range": 450, "block": false, "weaponType": "FT", "seconds": 14.267 },
-                        { "range": 550, "block": true, "weaponType": "HG", "seconds": 12.367 },
-                        { "range": 650, "block": true, "weaponType": "AR", "seconds": 14.2 },
-                        { "range": 650, "block": true, "weaponType": "GL", "seconds": 13.933 },
-                        { "range": 650, "block": true, "weaponType": "HG", "seconds": 14.167 },
-                        { "range": 650, "block": true, "weaponType": "SR", "seconds": 13.766 },
-                        { "range": 650, "block": false, "weaponType": "AR", "seconds": 14.9 },
-                        { "range": 750, "block": true, "weaponType": "SR", "seconds": 16.366 },
-                        { "range": 750, "block": false, "weaponType": "MG", "seconds": 12.599 },
-                        { "range": 750, "block": false, "weaponType": "SR", "seconds": 16.8 },
-                        { "range": 850, "block": true, "weaponType": "RL", "seconds": 13.5 },
-                        { "range": 850, "block": true, "weaponType": "SR", "seconds": 14.667 },
-                        { "range": 850, "block": false, "weaponType": "RG", "seconds": 14.899 },
-                        { "range": 850, "block": false, "weaponType": "MT", "seconds": 18.633 }
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 14.934
+                        },
+                        {
+                            "range": 350,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 15.067
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 14.034
+                        },
+                        {
+                            "range": 350,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 14.867
+                        },
+                        {
+                            "range": 450,
+                            "block": true,
+                            "weaponType": "SMG",
+                            "seconds": 14.567
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SG",
+                            "seconds": 14.3
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "SMG",
+                            "seconds": 14.733
+                        },
+                        {
+                            "range": 450,
+                            "block": false,
+                            "weaponType": "FT",
+                            "seconds": 14.267
+                        },
+                        {
+                            "range": 550,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 12.367
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "AR",
+                            "seconds": 14.2
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "GL",
+                            "seconds": 13.933
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "HG",
+                            "seconds": 14.167
+                        },
+                        {
+                            "range": 650,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 13.766
+                        },
+                        {
+                            "range": 650,
+                            "block": false,
+                            "weaponType": "AR",
+                            "seconds": 14.9
+                        },
+                        {
+                            "range": 750,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 16.366
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "MG",
+                            "seconds": 12.599
+                        },
+                        {
+                            "range": 750,
+                            "block": false,
+                            "weaponType": "SR",
+                            "seconds": 16.8
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "RL",
+                            "seconds": 13.5
+                        },
+                        {
+                            "range": 850,
+                            "block": true,
+                            "weaponType": "SR",
+                            "seconds": 14.667
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "RG",
+                            "seconds": 14.899
+                        },
+                        {
+                            "range": 850,
+                            "block": false,
+                            "weaponType": "MT",
+                            "seconds": 18.633
+                        }
                     ]
                 }
             },
