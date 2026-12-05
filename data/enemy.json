@@ -5010,6 +5010,7 @@
             ],
             "size": "big",
             "class": "Gregorius",
+            "manualSkills": false,
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false
@@ -7021,6 +7022,7 @@
             ],
             "size": "superBig",
             "class": "Yesod",
+            "manualSkills": false,
             "bossGroup": [
                 [
                     "e0013",
@@ -10826,6 +10828,7 @@
             "atk_attribute": "神秘",
             "size": "middle",
             "class": "Gregorius",
+            "manualSkills": false,
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false,
@@ -11138,6 +11141,7 @@
             "atk_attribute": "貫通",
             "size": "middle",
             "class": "HoverCraft",
+            "manualSkills": false,
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false
