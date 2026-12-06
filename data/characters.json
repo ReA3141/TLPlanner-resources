@@ -45192,16 +45192,10 @@
                 "NS": {
                     "default": {
                         "skillname": "れっつどっきんぐ～",
-                        "autoTrigger": [
-                            {
-                                "on": "effect",
-                                "effectTypes": [
-                                    "firing_signal"
-                                ],
-                                "target": "self",
-                                "count": 3
-                            }
-                        ],
+                        "triggerStack": {
+                            "type": "firing_signal",
+                            "count": 3
+                        },
                         "hittime": 1.833,
                         "effect": [
                             {
@@ -45288,9 +45282,6 @@
                                 "skill_attribute": "firing_signal",
                                 "skill_tage": "own",
                                 "duplicate": 3
-                            },
-                            {
-                                "skill_attribute": "causeOfNS"
                             },
                             {
                                 "skill_attribute": "otherUsed",
@@ -55986,9 +55977,6 @@
                                 "skill_attribute": "sun_oil",
                                 "skill_tage": "own",
                                 "duplicate": 3
-                            },
-                            {
-                                "skill_attribute": "causeOfSS"
                             }
                         ]
                     }
@@ -56040,9 +56028,6 @@
                                 "skill_attribute": "sun_oil",
                                 "skill_tage": "own",
                                 "duplicate": 3
-                            },
-                            {
-                                "skill_attribute": "causeOfSS"
                             }
                         ]
                     }
@@ -56089,6 +56074,10 @@
                 "SS": {
                     "default": {
                         "skillname": "いってらっしゃい",
+                        "triggerStack": {
+                            "type": "sun_oil",
+                            "count": 3
+                        },
                         "effect": [
                             {
                                 "skill_attribute": "heal",
