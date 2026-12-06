@@ -13548,7 +13548,8 @@
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false,
-                "initialCount": 0
+                "initialCount": 0,
+                "startsOnField": false
             },
             "difficulty": {
                 "NORMAL": {
@@ -13670,7 +13671,8 @@
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false,
-                "initialCount": 0
+                "initialCount": 0,
+                "startsOnField": false
             },
             "difficulty": {
                 "NORMAL": {
