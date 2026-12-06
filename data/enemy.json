@@ -7428,20 +7428,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "HARD": {
                     "HP": 300000,
@@ -7456,20 +7443,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "VERYHARD": {
                     "HP": 1000000,
@@ -7484,20 +7458,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "HARDCORE": {
                     "HP": 2000000,
@@ -7512,20 +7473,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "EXTREME": {
                     "HP": 8500000,
@@ -7540,20 +7488,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "INSANE": {
                     "HP": 18000000,
@@ -7568,20 +7503,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "TORMENT": {
                     "HP": 32000000,
@@ -7596,20 +7518,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 },
                 "LUNATIC": {
                     "HP": 100000000,
@@ -7624,20 +7533,7 @@
                     "damage_regist": 75,
                     "GGauge": 999999999,
                     "GTime": 32,
-                    "skill": {
-                        "skill_0": {
-                            "skillname": "こうなったら……！",
-                            "hittime": 0,
-                            "effect": [
-                                {
-                                    "skill_attribute": "cri_regist",
-                                    "skill_tage": "own",
-                                    "skilltime": 32,
-                                    "rate": 50
-                                }
-                            ]
-                        }
-                    }
+                    "skill": {}
                 }
             }
         },
