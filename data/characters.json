@@ -53999,6 +53999,8 @@
                                 "skill_attribute": "yurusanai",
                                 "skill_tage": "own",
                                 "skilltime": 30,
+                                "sub_attribute": "cri_damage",
+                                "sub_skilltime": 30,
                                 "duplicate": 3,
                                 "rate": [
                                     5.3,
@@ -56099,12 +56101,9 @@
                             {
                                 "skill_attribute": "uv_barrier",
                                 "skill_tage": "ignoreST",
-                                "skilltime": 30
-                            },
-                            {
-                                "skill_attribute": "atk",
-                                "skill_tage": "ignoreST",
                                 "skilltime": 30,
+                                "sub_attribute": "atk",
+                                "sub_skilltime": 30,
                                 "rate": [
                                     10.3,
                                     10.8,
@@ -81746,8 +81745,10 @@
                                 ]
                             },
                             {
-                                "skill_attribute": "atk",
+                                "skill_attribute": "pudding",
                                 "skilltime": 35,
+                                "sub_attribute": "atk",
+                                "sub_skilltime": 35,
                                 "skill_tage": "all",
                                 "rate": [
                                     13.9,
