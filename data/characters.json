@@ -15096,6 +15096,7 @@
                         "skillname": "最終手段",
                         "cost": 6,
                         "hittime": 2.234,
+                        "editableHitCounts": true,
                         "cooltime": 6.067,
                         "effect": [
                             {
@@ -19213,6 +19214,7 @@
                         "skillname": "灼熱のセレナーデ",
                         "cost": 4,
                         "hittime": 0.0,
+                        "editableHitCounts": true,
                         "cooltime": 5.366,
                         "effect": [
                             {
@@ -65577,6 +65579,7 @@
                         "skillname": "これは高確率で痛いよ",
                         "cost": 4,
                         "hittime": 0.0,
+                        "editableHitCounts": true,
                         "cooltime": 4.034,
                         "effect": [
                             {
