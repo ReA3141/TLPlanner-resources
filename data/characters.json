@@ -19220,8 +19220,36 @@
                                 "skill_pattern": "many",
                                 "skill_tage": "all",
                                 "hitAmount": [
-                                    3,
-                                    3,
+                                    3
+                                ],
+                                "rate": [
+                                    409,
+                                    471,
+                                    594,
+                                    655,
+                                    778
+                                ]
+                            },
+                            {
+                                "skill_attribute": "damage",
+                                "skill_pattern": "many",
+                                "skill_tage": "all",
+                                "hitAmount": [
+                                    3
+                                ],
+                                "rate": [
+                                    409,
+                                    471,
+                                    594,
+                                    655,
+                                    778
+                                ]
+                            },
+                            {
+                                "skill_attribute": "damage",
+                                "skill_pattern": "many",
+                                "skill_tage": "all",
+                                "hitAmount": [
                                     3
                                 ],
                                 "rate": [
