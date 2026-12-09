@@ -71100,6 +71100,7 @@
                             {
                                 "skill_attribute": "cri",
                                 "start": true,
+                                "skill_tage": "ignoreAll",
                                 "skilltime": 60,
                                 "rate": [
                                     11.5,
