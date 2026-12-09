@@ -24391,9 +24391,13 @@
                             {
                                 "skill_attribute": "christmas",
                                 "skill_tage": "all",
-                                "sub_attribute": "sp_atk",
-                                "sub_skilltime": 50,
                                 "duplicate": 15,
+                                "sharedStack": true
+                            },
+                            {
+                                "skill_attribute": "sp_atk",
+                                "skill_tage": "all",
+                                "skilltime": 50,
                                 "rate": [
                                     2.3,
                                     2.3,
@@ -58396,6 +58400,275 @@
                     }
                 }
             }
+        },
+        {
+            "id": "st0194",
+            "name": "シミコ（マジカル）",
+            "img": "standing/シミコ（マジカル）.png",
+            "icon": "face/シミコ（マジカル）.png",
+            "atk_attribute": "爆発",
+            "def_attribute": "軽装甲",
+            "status": {
+                "atk": 359.1,
+                "heal": 1764,
+                "hit": 750,
+                "avoid": 742,
+                "cri": 214,
+                "cri_damage": 200,
+                "penetrate": 0,
+                "balance": 1296,
+                "urban": "S",
+                "outdoor": "B",
+                "indoor": "D",
+                "range": 650,
+                "block": false,
+                "weapon_type": "AR"
+            },
+            "dps": {
+                "hit": 15,
+                "hits": 3,
+                "delay": 65,
+                "reload": 73,
+                "beforeTime": 165
+            },
+            "limit": {
+                "atk": [
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6,
+                    5,
+                    5,
+                    6
+                ],
+                "heal": [
+                    8,
+                    9,
+                    8,
+                    9,
+                    8,
+                    8,
+                    9,
+                    8,
+                    9,
+                    8,
+                    8,
+                    9,
+                    8,
+                    9,
+                    8,
+                    8,
+                    9,
+                    8,
+                    9,
+                    8,
+                    8,
+                    9,
+                    8,
+                    9,
+                    8
+                ]
+            },
+            "weapon": [
+                {
+                    "wep1": "hat",
+                    "wep2": "hairpin",
+                    "wep3": "watch",
+                    "unique_wep": [
+                        {
+                            "atk": 470,
+                            "heal": 0
+                        }
+                    ]
+                }
+            ],
+            "bond": [
+                {
+                    "atk": [
+                        3,
+                        4,
+                        6,
+                        7,
+                        2,
+                        3,
+                        4
+                    ],
+                    "heal": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            ],
+            "school": "TR",
+            "battleClass": "attacker",
+            "class": "シミコ",
+            "skill": {
+                "EX": {
+                    "default": {
+                        "skillname": "これでとどめよ！",
+                        "cost": 4,
+                        "hittime": 0,
+                        "cooltime": 5.8,
+                        "effect": [
+                            {
+                                "skill_attribute": "damage",
+                                "skill_pattern": "many",
+                                "skill_tage": "all",
+                                "hitAmount": [
+                                    2.3,
+                                    2.4,
+                                    2.5,
+                                    2.7
+                                ],
+                                "rate": [
+                                    593,
+                                    682,
+                                    860,
+                                    949,
+                                    1127
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "NS": {
+                    "default": {
+                        "skillname": "悪の騎士団、行くわよ！",
+                        "cycleForSec": 30,
+                        "hittime": 1.466,
+                        "effect": [
+                            {
+                                "skill_attribute": "cri_damage_regist",
+                                "skill_tage": "all",
+                                "skilltime": 15,
+                                "rate": [
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8,
+                                    16.8
+                                ]
+                            },
+                            {
+                                "skill_attribute": "atk",
+                                "skill_tage": "own",
+                                "skilltime": 27,
+                                "rate": [
+                                    28.7,
+                                    30.2,
+                                    31.6,
+                                    37.3,
+                                    38.8,
+                                    40.2,
+                                    46,
+                                    47.4,
+                                    48.8,
+                                    54.6
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "NS+": {
+                    "default": {
+                        "skillname": ""
+                    }
+                },
+                "PS": [
+                    {
+                        "skill_attribute": "cri_damage",
+                        "rate": [
+                            14,
+                            14.7,
+                            15.4,
+                            18.2,
+                            18.9,
+                            19.6,
+                            22.4,
+                            23.1,
+                            23.8,
+                            26.6
+                        ]
+                    }
+                ],
+                "PS+": [
+                    {
+                        "skill_attribute": "cri_damage",
+                        "rate": [
+                            2000,
+                            2100,
+                            2200,
+                            2600,
+                            2700,
+                            2800,
+                            3200,
+                            3300,
+                            3400,
+                            3800
+                        ]
+                    }
+                ],
+                "SS": {
+                    "default": {
+                        "skillname": "オモチャ発見♡",
+                        "autoTrigger": [
+                            {
+                                "on": "hit",
+                                "source": "any",
+                                "condition": "middle"
+                            }
+                        ],
+                        "effect": [
+                            {
+                                "skill_attribute": "add_damage",
+                                "hitAmount": 1,
+                                "skill_tage": "enemy",
+                                "allow": "middle",
+                                "rate": [
+                                    5,
+                                    5.2,
+                                    5.5,
+                                    6.5,
+                                    6.7,
+                                    7,
+                                    7.9,
+                                    8.2,
+                                    8.4,
+                                    9.4
+                                ]
+                            }
+                        ]
+                    }
+                }
+            }
         }
     ],
     "specials": [
@@ -69037,12 +69310,13 @@
                                 "skill_attribute": "christmas",
                                 "skill_tage": "all",
                                 "duplicate": 15,
+                                "sharedStack": true,
                                 "rate": [
-                                    1,
-                                    1,
-                                    1,
-                                    1,
-                                    1
+                                    0.3,
+                                    0.4,
+                                    0.5,
+                                    0.6,
+                                    0.7
                                 ]
                             }
                         ]
