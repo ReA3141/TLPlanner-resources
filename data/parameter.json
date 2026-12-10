@@ -284,5 +284,14 @@
     },
     "aaStart": {
         "defaultSeconds": 5
+    },
+    "statusGrowth": {
+        "attack": {
+            "lv100Multiplier": 9.999,
+            "levelSteps": 99
+        },
+        "heal": {
+            "perLevelPercent": 2.02
+        }
     }
 }
