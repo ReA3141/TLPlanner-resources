@@ -49964,7 +49964,6 @@
                             },
                             {
                                 "skill_attribute": "formChange",
-                                "everyUse": 3,
                                 "skill_tage": "own",
                                 "skilltime": 10,
                                 "dps": {
@@ -50005,7 +50004,6 @@
                             {
                                 "skill_attribute": "cri_damage",
                                 "skill_tage": "own",
-                                "skip": 2,
                                 "skilltime": 10,
                                 "rate": [
                                     12.5,
@@ -50065,16 +50063,6 @@
                 "SS": {
                     "default": {
                         "skillname": "ハーモニカ",
-                        "autoTrigger": [
-                            {
-                                "on": "effect",
-                                "effectTypes": [
-                                    "fullAuto",
-                                    "full_auto"
-                                ],
-                                "target": "self"
-                            }
-                        ],
                         "hittime": 1.4,
                         "effect": [
                             {
@@ -81432,8 +81420,7 @@
                                     7.5,
                                     7.9,
                                     8.3,
-                                    9,
-                                    8,
+                                    9.8,
                                     10.2,
                                     10.5,
                                     12,
