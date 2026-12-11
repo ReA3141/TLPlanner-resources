@@ -26224,6 +26224,18 @@
                                 "skill_attribute": "silverBallet",
                                 "skill_tage": "own",
                                 "skilltime": 30
+                            },
+                            {
+                                "skill_attribute": "add_damage",
+                                "skill_tage": "own",
+                                "skilltime": 30,
+                                "rate": [
+                                    9.4,
+                                    10.8,
+                                    13.6,
+                                    15,
+                                    17.9
+                                ]
                             }
                         ]
                     }
@@ -26299,11 +26311,7 @@
                             {
                                 "on": "hit",
                                 "source": "any",
-                                "requires": {
-                                    "selfEffects": [
-                                        "silverBallet"
-                                    ]
-                                }
+                                "condition": "specialArmor"
                             }
                         ],
                         "effect": [
@@ -27891,7 +27899,7 @@
                             {
                                 "skill_attribute": "atk",
                                 "skill_tage": "own",
-                                "skilltime": 25,
+                                "skilltime": 40,
                                 "rate": [
                                     27.4,
                                     28.6,
@@ -27907,7 +27915,7 @@
                             },
                             {
                                 "skill_attribute": "mei-kyou-si-sui",
-                                "skilltime": 25,
+                                "skilltime": 40,
                                 "skill_tage": "own"
                             }
                         ]
@@ -27922,7 +27930,7 @@
                                 "skill_attribute": "atk",
                                 "skill_tage": "own",
                                 "start": true,
-                                "skilltime": 25,
+                                "skilltime": 40,
                                 "rate": [
                                     31.4,
                                     32.7,
@@ -27938,7 +27946,7 @@
                             },
                             {
                                 "skill_attribute": "mei-kyou-si-sui",
-                                "skilltime": 25,
+                                "skilltime": 40,
                                 "start": true,
                                 "skill_tage": "own"
                             },
@@ -33351,6 +33359,54 @@
                                     23.3,
                                     27.6
                                 ]
+                            }
+                        ]
+                    },
+                    "passion": {
+                        "skillname": "百花繚乱式射撃術",
+                        "cost": 3,
+                        "hittime": 1.633,
+                        "cooltime": 4.834,
+                        "effect": [
+                            {
+                                "skill_attribute": "damage",
+                                "skill_pattern": "one",
+                                "skill_tage": "enemy",
+                                "hitAmount": [
+                                    1.633,
+                                    1.867,
+                                    2.100,
+                                    2.333,
+                                    2.567,
+                                    2.800,
+                                    3.033,
+                                    3.267,
+                                    3.467
+                                ],
+                                "rate": [
+                                    263.5,
+                                    303.7,
+                                    383,
+                                    422.2,
+                                    501.5
+                                ]
+                            },
+                            {
+                                "skill_attribute": "burn",
+                                "skilltime": 20,
+                                "skill_tage": "enemy",
+                                "rate": [
+                                    14.5,
+                                    16.7,
+                                    21.1,
+                                    23.3,
+                                    27.6
+                                ]
+                            },
+                            {
+                                "skill_attribute": "penetrate_rate",
+                                "skill_tage": "own",
+                                "rate": 35
                             }
                         ]
                     }
@@ -40351,7 +40407,7 @@
                         "autoTrigger": [
                             {
                                 "on": "hit",
-                                "source": "any",
+                                "source": "AA",
                                 "condition": "poison"
                             }
                         ],
@@ -47901,6 +47957,11 @@
                         "cost": 5,
                         "hittime": 0.0,
                         "cooltime": 6.066,
+                        "effectBonus": {
+                            "type": "magicalPower",
+                            "count": 2,
+                            "rate": 50
+                        },
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -47916,9 +47977,6 @@
                                     1152,
                                     1368
                                 ]
-                            },
-                            {
-                                "skill_attribute": "causeOfSS"
                             }
                         ]
                     }
@@ -48459,7 +48517,7 @@
                             {
                                 "skill_attribute": "atk_speed",
                                 "skilltime": 18,
-                                "skill_tage": "ignore",
+                                "skill_tage": "ignoreAll",
                                 "rate": [
                                     23.7,
                                     27.2,
@@ -49966,12 +50024,14 @@
                                 "skill_attribute": "formChange",
                                 "skill_tage": "own",
                                 "skilltime": 10,
+                                "reloadOnStart": true,
+                                "infiniteAmmo": true,
                                 "dps": {
-                                    "hit": 15,
+                                    "hit": 60,
                                     "hits": 4,
-                                    "delay": 1,
-                                    "reload": 0,
-                                    "beforeTime": 1
+                                    "delay": 3,
+                                    "reload": 55,
+                                    "beforeTime": 58
                                 },
                                 "rate": [
                                     -47.2,
@@ -49980,11 +50040,6 @@
                                     -15.2,
                                     0.8
                                 ]
-                            },
-                            {
-                                "skill_attribute": "amoClip",
-                                "skill_tage": "own",
-                                "duplicate": 3
                             },
                             {
                                 "skill_attribute": "causeOfSS"
@@ -49996,10 +50051,6 @@
                     "default": {
                         "skillname": "薬莢回収",
                         "hittime": 0.0,
-                        "triggerStack": {
-                            "type": "amoClip",
-                            "count": 3
-                        },
                         "effect": [
                             {
                                 "skill_attribute": "cri_damage",
@@ -50017,6 +50068,17 @@
                                     21.3,
                                     23.9
                                 ]
+                            }
+                        ]
+                    },
+                    "clip": {
+                        "skillname": "薬莢回収",
+                        "hittime": 0.0,
+                        "effect": [
+                            {
+                                "skill_attribute": "amoClip",
+                                "skill_tage": "own",
+                                "duplicate": 3
                             }
                         ]
                     }
@@ -51863,6 +51925,7 @@
                             {
                                 "skill_attribute": "damage",
                                 "skill_pattern": "one",
+                                "skill_critical": true,
                                 "hitAmount": [
                                     3.167
                                 ],
@@ -52996,7 +53059,7 @@
                             },
                             {
                                 "skill_attribute": "search",
-                                "skill_tage": "ally",
+                                "skill_tage": "all",
                                 "class_tage": "attacker",
                                 "duplicate": 6,
                                 "rate": [
@@ -57277,7 +57340,6 @@
                                     2.5,
                                     2.5
                                 ],
-                                "skill_critical": false,
                                 "rate": [
                                     1176,
                                     1352,
@@ -57333,7 +57395,7 @@
                                 "skill_attribute": "medal",
                                 "skill_tage": "own",
                                 "amount": "target",
-                                "sub_attribute": "damage_up_baff",
+                                "sub_attribute": "damage_up_atk",
                                 "duplicate": 4,
                                 "rate": [
                                     10,
@@ -57358,7 +57420,7 @@
                                 "skill_attribute": "medal",
                                 "skill_tage": "own",
                                 "amount": "target",
-                                "sub_attribute": "damage_up_baff",
+                                "sub_attribute": "damage_up_atk",
                                 "duplicate": 4,
                                 "rate": [
                                     10,
@@ -76878,6 +76940,10 @@
                         "cost": 6,
                         "hittime": 0.0,
                         "cooltime": 7.4,
+                        "effectBonus": {
+                            "type": "tour",
+                            "rate": 15
+                        },
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -76937,7 +77003,6 @@
                             },
                             {
                                 "skill_attribute": "tour",
-                                "skip": 6,
                                 "skill_tage": "own",
                                 "skilltime": 40
                             },

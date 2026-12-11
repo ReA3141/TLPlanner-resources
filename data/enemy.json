@@ -6799,7 +6799,7 @@
                         {
                             "max": 7,
                             "icon": "safe",
-                            "damageUp": 200
+                            "damageUp": 250
                         },
                         {
                             "max": 9,

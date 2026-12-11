@@ -36,7 +36,8 @@
                         "skillname": "主砲照準、発射",
                         "effectBonus": {
                             "type": "grenade",
-                            "rate": 50
+                            "rate": 50,
+                            "consume": true
                         },
                         "cycleForSec": 15,
                         "hittime": 0.0,
