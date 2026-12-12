@@ -1889,6 +1889,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -1953,6 +1954,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2017,6 +2019,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2081,6 +2084,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2145,6 +2149,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2209,6 +2214,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2291,6 +2297,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
@@ -2385,6 +2392,7 @@
                         },
                         "skill_1": {
                             "skillname": "ウルガータ",
+                            "manual": false,
                             "hittime": 0,
                             "effect": [
                                 {
