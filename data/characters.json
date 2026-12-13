@@ -24374,7 +24374,7 @@
                         "cooltime": 5.033,
                         "effect": [
                             {
-                                "skill_attribute": "cri_damage_field",
+                                "skill_attribute": "cri_damage",
                                 "skilltime": 50,
                                 "skill_tage": "all",
                                 "rate": [
