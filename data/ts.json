@@ -1266,6 +1266,7 @@
                             {
                                 "skill_attribute": "sp_atk_field",
                                 "skill_tage": "all",
+                                "deleyTime": 4.2,
                                 "skilltime": 11,
                                 "rate": [
                                     68,
@@ -1287,6 +1288,7 @@
                             {
                                 "skill_attribute": "atk_field",
                                 "skill_tage": "all",
+                                "deleyTime": 2.033,
                                 "skilltime": 44,
                                 "rate": [
                                     16.4,

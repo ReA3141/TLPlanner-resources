@@ -19518,9 +19518,6 @@
                                     255,
                                     302
                                 ]
-                            },
-                            {
-                                "skill_attribute": "causeOfSS"
                             }
                         ]
                     }
@@ -24377,7 +24374,7 @@
                         "cooltime": 5.033,
                         "effect": [
                             {
-                                "skill_attribute": "cri_damage",
+                                "skill_attribute": "cri_damage_field",
                                 "skilltime": 50,
                                 "skill_tage": "all",
                                 "rate": [
@@ -59917,8 +59914,9 @@
                         "effect": [
                             {
                                 "skill_attribute": "damage",
-                                "skill_pattern": "many",
-                                "skill_tage": "enemy",
+                                "skill_pattern": "each",
+                                "skill_tage": "all",
+                                "target_max": 4,
                                 "hitAmount": [
                                     1.467,
                                     1.8,
@@ -59948,8 +59946,9 @@
                         "effect": [
                             {
                                 "skill_attribute": "damage",
-                                "skill_pattern": "many",
-                                "skill_tage": "enemy",
+                                "skill_pattern": "each",
+                                "skill_tage": "all",
+                                "target_max": 4,
                                 "hitAmount": [
                                     1.467,
                                     1.8,
@@ -78840,7 +78839,8 @@
                         "effect": [
                             {
                                 "skill_attribute": "move_speed_debaff",
-                                "skill_tage": "enemy",
+                                "skill_tage": "all",
+                                "target_max": 5,
                                 "skilltime": 13,
                                 "rate": [
                                     16.9,
@@ -78852,7 +78852,8 @@
                             },
                             {
                                 "skill_attribute": "knockOut",
-                                "skill_tage": "enemy",
+                                "skill_tage": "all",
+                                "target_max": 5,
                                 "rate": [
                                     4.4,
                                     4.7,
@@ -82376,7 +82377,7 @@
                                 "fixed": true,
                                 "skill_tage": "own",
                                 "skilltime": 25,
-                                "deleyTime": 1.9,
+                                "deleyTime": 3.033,
                                 "rate": [
                                     519,
                                     597,
