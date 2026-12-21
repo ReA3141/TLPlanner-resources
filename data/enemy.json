@@ -13,6 +13,8 @@
             ],
             "size": "superBig",
             "class": "Binner",
+            "manualSkills": false,
+            "groggyDisplayDelayFrames": 2,
             "hpControl": {
                 "isShared": false,
                 "reflectToRepresentative": false
@@ -162,7 +164,11 @@
                     "Lv": 17,
                     "damage_regist": 0,
                     "GGauge": 150000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        180000,
+                        75000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -252,7 +258,11 @@
                     "Lv": 25,
                     "damage_regist": 0,
                     "GGauge": 300000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        480000,
+                        200000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -342,7 +352,11 @@
                     "Lv": 35,
                     "damage_regist": 0,
                     "GGauge": 450000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        660000,
+                        275000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -432,7 +446,11 @@
                     "Lv": 50,
                     "damage_regist": 0,
                     "GGauge": 800000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        1200000,
+                        500000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -511,7 +529,7 @@
                     }
                 },
                 "EXTREME": {
-                    "HP": 6000000,
+                    "HP": 4500000,
                     "atk": 8000,
                     "def": 3900,
                     "avoid": 100,
@@ -522,7 +540,11 @@
                     "Lv": 70,
                     "damage_regist": 0,
                     "GGauge": 2000000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        2700000,
+                        1125000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -612,7 +634,11 @@
                     "Lv": 80,
                     "damage_regist": 0,
                     "GGauge": 2100000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        4620000,
+                        1925000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -702,7 +728,11 @@
                     "Lv": 90,
                     "damage_regist": 0,
                     "GGauge": 6500000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        13800000,
+                        5750000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -798,7 +828,11 @@
                     "Lv": 90,
                     "damage_regist": 0,
                     "GGauge": 10000000,
-                    "GTime": 10,
+                    "GTime": 10.067,
+                    "phaseHpThresholds": [
+                        30000000,
+                        12500000
+                    ],
                     "skill": {
                         "skill_0": {
                             "skillname": "アツィルトの光",
@@ -892,7 +926,7 @@
                                 {
                                     "skill_attribute": "costHeal",
                                     "fixed": true,
-                                    "skill_tage": "all",
+                                    "skill_tage": "ST",
                                     "skilltime": 10,
                                     "rate": 600
                                 }
@@ -2480,6 +2514,7 @@
             ],
             "size": "big",
             "class": "KAITEN",
+            "manualSkills": false,
             "bossGroup": [
                 [
                     "e0109",
@@ -2899,7 +2934,7 @@
                     "Lv": 17,
                     "damage_regist": 0,
                     "GGauge": 200000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -2962,7 +2997,7 @@
                     "Lv": 25,
                     "damage_regist": 0,
                     "GGauge": 450000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3025,7 +3060,7 @@
                     "Lv": 35,
                     "damage_regist": 0,
                     "GGauge": 1000000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3088,7 +3123,7 @@
                     "Lv": 50,
                     "damage_regist": 0,
                     "GGauge": 1700000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3151,7 +3186,7 @@
                     "Lv": 70,
                     "damage_regist": 0,
                     "GGauge": 7500000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3214,7 +3249,7 @@
                     "Lv": 80,
                     "damage_regist": 0,
                     "GGauge": 10000000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3288,7 +3323,7 @@
                     "Lv": 90,
                     "damage_regist": 0,
                     "GGauge": 30000000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",
@@ -3362,7 +3397,7 @@
                     "Lv": 90,
                     "damage_regist": 0,
                     "GGauge": 2000000000,
-                    "GTime": 10,
+                    "GTime": 10.1,
                     "skill": {
                         "skill_0": {
                             "skillname": "無限回転・SUPER海老マシンガン",

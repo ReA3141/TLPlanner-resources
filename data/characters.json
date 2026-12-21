@@ -127,6 +127,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "優雅に排除します",
                         "cost": 2,
                         "hittime": 1.367,
@@ -391,6 +392,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "グレネード、大盛りで！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -647,6 +649,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "intulit mortem",
                         "cost": 5,
                         "hittime": 0.0,
@@ -927,6 +930,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "spicea aqua",
                         "cost": 5,
                         "hittime": 2.467,
@@ -1545,6 +1549,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ねぇねぇこれ見て！",
                         "cost": 5,
                         "hittime": 2.867,
@@ -2070,6 +2075,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "世界の法則が崩壊します！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -2096,6 +2102,7 @@
                         ]
                     },
                     "charge-1": {
+                        "requiresEnemyTarget": false,
                         "skillname": "世界の法則が崩壊します！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -2122,6 +2129,7 @@
                         ]
                     },
                     "charge-2": {
+                        "requiresEnemyTarget": false,
                         "skillname": "世界の法則が崩壊します！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -2630,6 +2638,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ハードボイルドショット",
                         "cost": 4,
                         "hittime": 0.0,
@@ -2956,6 +2965,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ハードボイルド・羽根つきショット",
                         "cost": 6,
                         "hittime": 0.0,
@@ -3234,6 +3244,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "一網打尽",
                         "cost": 3,
                         "hittime": 0.0,
@@ -3494,6 +3505,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "疾風怒濤",
                         "cost": 4,
                         "hittime": 0.0,
@@ -4067,6 +4079,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "イズナ流忍法・夏バージョン",
                         "cost": 2,
                         "hittime": 1.533,
@@ -4700,6 +4713,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "つめた～いココナッツジュース！",
                         "cost": 4,
                         "hittime": 1.634,
@@ -5539,6 +5553,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "パニックブリンガー",
                         "cost": 6,
                         "hittime": 2.366,
@@ -5866,6 +5881,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "迅速に、正確に",
                         "cost": 7,
                         "hittime": 1.933,
@@ -6200,6 +6216,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "交渉はここまでですね……！",
                         "cost": 3,
                         "hittime": 2.367,
@@ -6808,6 +6825,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "セイなる手榴弾",
                         "cost": 3,
                         "hittime": 0.0,
@@ -7360,6 +7378,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "そういうのはダメなんですよ？",
                         "cost": 5,
                         "hittime": 0.0,
@@ -7682,6 +7701,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "空腹のイライラ",
                         "cost": 5,
                         "hittime": 0.0,
@@ -7975,6 +7995,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ドローン召喚：火力支援",
                         "cost": 2,
                         "hittime": 0.0,
@@ -8259,6 +8280,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ライド＆グレネード",
                         "cost": 4,
                         "hittime": 1.967,
@@ -8529,6 +8551,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "オーダーメイド閃光弾",
                         "cost": 4,
                         "hittime": 0.0,
@@ -8858,6 +8881,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "スパートをかけます！",
                         "cost": 3,
                         "hittime": 0.0,
@@ -9445,6 +9469,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "親衛隊、集合！",
                         "cost": 5,
                         "hittime": 0.0,
@@ -9723,6 +9748,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "これは痛いかもよ～",
                         "cost": 4,
                         "hittime": 0.0,
@@ -10018,6 +10044,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "夏の海辺、ふぃ～ば～",
                         "cost": 6,
                         "hittime": 3.1,
@@ -12216,6 +12243,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "あぁ？ぶっ殺されてぇか？",
                         "cost": 2,
                         "cooltime": 5,
@@ -12298,6 +12326,7 @@
                         ]
                     },
                     "angry": {
+                        "requiresEnemyTarget": true,
                         "skillname": "あぁ？ぶっ殺されてぇか？[怒り状態]",
                         "cost": 2,
                         "cooltime": 5,
@@ -12769,6 +12798,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "そこ、動くなっ！",
                         "cost": 4,
                         "cooltime": 5.266,
@@ -13080,6 +13110,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "お仕置きの時間です～♣",
                         "cost": 5,
                         "hittime": 0.0,
@@ -13368,6 +13399,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "涼しくな～れ♧",
                         "cost": 6,
                         "hittime": 0.0,
@@ -13695,6 +13727,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "アーマーピアッシング弾",
                         "cost": 5,
                         "hittime": 0.0,
@@ -13962,6 +13995,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "乱れ撃ち",
                         "cost": 4,
                         "hittime": 0.0,
@@ -14216,6 +14250,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "貫くエレガンス",
                         "cost": 3,
                         "hittime": 0.0,
@@ -14476,6 +14511,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "終幕：イシュ・ボシェテ",
                         "cost": 7,
                         "hittime": 0.0,
@@ -14761,6 +14797,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "絶海：イシュ・ボシェテ",
                         "cost": 3,
                         "hittime": 0.0,
@@ -15093,6 +15130,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "最終手段",
                         "cost": 6,
                         "hittime": 2.234,
@@ -15431,6 +15469,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "助けて、ペロロ様！",
                         "cost": 5,
                         "hittime": 5.967,
@@ -16257,6 +16296,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "戦術的鎮圧",
                         "cost": 4,
                         "hittime": 5.33,
@@ -16844,6 +16884,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "世界をもっと色鮮やかに！",
                         "cost": 5,
                         "hittime": 1.3,
@@ -17118,6 +17159,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "革命的突撃！",
                         "cost": 3,
                         "hittime": 0.0,
@@ -17391,6 +17433,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "虚しい世界",
                         "cost": 5,
                         "hittime": 2.933,
@@ -17697,6 +17740,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ミチル流忍法っ！！",
                         "cost": 5,
                         "hittime": 1.433,
@@ -17998,6 +18042,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ドローイングアート",
                         "cost": 3,
                         "hittime": 1,
@@ -18610,6 +18655,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "自走式閃光ドローン",
                         "cost": 3,
                         "hittime": 0.0,
@@ -18927,6 +18973,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "小心者の観測",
                         "cost": 3,
                         "hittime": 1.5,
@@ -19211,6 +19258,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "灼熱のセレナーデ",
                         "cost": 4,
                         "hittime": 0.0,
@@ -19495,6 +19543,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "迎春のシンフォニー",
                         "cost": 2,
                         "hittime": 0.0,
@@ -19798,6 +19847,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "生みの苦しみ",
                         "cost": 3,
                         "hittime": 0.0,
@@ -20449,6 +20499,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ゲームスタート！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -20753,6 +20804,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "深紅の花占い",
                         "cost": 4,
                         "hittime": 4.167,
@@ -21071,6 +21123,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "秘色の花占い",
                         "cost": 5,
                         "hittime": 4.2,
@@ -21110,6 +21163,7 @@
                         ]
                     },
                     "second": {
+                        "requiresEnemyTarget": true,
                         "skillname": "秘色の花占い",
                         "cost": 5,
                         "hittime": 4.2,
@@ -21149,6 +21203,7 @@
                         ]
                     },
                     "third": {
+                        "requiresEnemyTarget": true,
                         "skillname": "秘色の花占い",
                         "cost": 5,
                         "hittime": 4.2,
@@ -21648,6 +21703,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "et omnia vanitas！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -22009,6 +22065,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "スイート・ファイア",
                         "cost": 4,
                         "hittime": 0.0,
@@ -22538,6 +22595,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "少し暑いかもしれない",
                         "cost": 7,
                         "hittime": 3.467,
@@ -23827,6 +23885,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "鋼の意志のピアッシング弾",
                         "cost": 3,
                         "hittime": 0.0,
@@ -24090,6 +24149,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "シグレ特製ボトルグレネード",
                         "cost": 5,
                         "hittime": 2.4,
@@ -24665,6 +24725,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "美食家の怒り",
                         "cost": 5,
                         "hittime": 0.0,
@@ -24937,6 +24998,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "食べ物の恨み",
                         "cost": 2,
                         "hittime": 0.0,
@@ -25196,6 +25258,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "誇りと信念",
                         "cost": 4,
                         "hittime": 1.567,
@@ -25548,6 +25611,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "Kyrie Eleison",
                         "cost": 6,
                         "hittime": 0.0,
@@ -25871,6 +25935,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "熱いの好きだよね～！",
                         "cost": 5,
                         "hittime": 2.1,
@@ -26172,6 +26237,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "洗礼の印",
                         "cost": 4,
                         "hittime": 4.3,
@@ -26553,6 +26619,7 @@
                         ]
                     },
                     "アビ・エシュフモード": {
+                        "requiresEnemyTarget": true,
                         "skillname": "システム：アビ・エシュフ",
                         "cost": 5,
                         "hittime": 0.0,
@@ -27141,6 +27208,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "トリッキーな変数",
                         "cost": 4,
                         "hittime": 0.0,
@@ -27849,6 +27917,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ファンたるもの",
                         "cost": 5,
                         "hittime": 0.0,
@@ -28161,6 +28230,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "アリス、お掃除します！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -28478,6 +28548,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "特殊武装：アームギア",
                         "cost": 2,
                         "hittime": 0.0,
@@ -28765,6 +28836,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "挑戦状を受け取ってください！",
                         "cost": 3,
                         "hittime": 3.467,
@@ -29329,6 +29401,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "竜虎相搏",
                         "cost": 3,
                         "hittime": 2.5,
@@ -29702,6 +29775,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "飛行ドローン稼働",
                         "cost": 2,
                         "hittime": 2.8,
@@ -29957,6 +30031,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "シグナルフレア、投擲！",
                         "cost": 4,
                         "hittime": 2.467,
@@ -30535,6 +30610,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "そんな事ないんだから！",
                         "cost": 3,
                         "hittime": 0.0,
@@ -30788,6 +30864,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "たっぷりかけちゃいますね♡",
                         "cost": 2,
                         "hittime": 0.0,
@@ -31099,6 +31176,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "最強のアイデア",
                         "cost": 5,
                         "hittime": 5.2,
@@ -31402,6 +31480,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "図書館ではお静かに",
                         "cost": 4,
                         "hittime": 0.0,
@@ -31680,6 +31759,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "祝砲の由来は……",
                         "cost": 3,
                         "hittime": 0.0,
@@ -31948,6 +32028,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ちょっと失礼するっす",
                         "cost": 6,
                         "hittime": 0.0,
@@ -32202,6 +32283,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ジャイアントヒール・クラッシュ",
                         "cost": 4,
                         "hittime": 1.067,
@@ -32471,6 +32553,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "常盤台の超電磁砲",
                         "cost": 3,
                         "hittime": 0.0,
@@ -32735,6 +32818,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "心理掌握",
                         "cost": 5,
                         "hittime": 1.034,
@@ -33019,6 +33103,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "まっすぐに芽生えた決意",
                         "cost": 7,
                         "hittime": 0.0,
@@ -33317,6 +33402,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "百花繚乱式射撃術",
                         "cost": 3,
                         "hittime": 1.633,
@@ -33360,6 +33446,7 @@
                         ]
                     },
                     "passion": {
+                        "requiresEnemyTarget": false,
                         "skillname": "百花繚乱式射撃術",
                         "cost": 3,
                         "hittime": 1.633,
@@ -33668,6 +33755,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "神機妙算の一手",
                         "cost": 5,
                         "hittime": 0.5,
@@ -33999,6 +34087,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "熊よけ鈴投げ",
                         "cost": 6,
                         "hittime": 2.3,
@@ -34820,6 +34909,7 @@
                         ]
                     },
                     "ride": {
+                        "requiresEnemyTarget": false,
                         "skillname": "イロハ先輩とパトロール！",
                         "cost": 5,
                         "img": "skillIcon/ibuki_ride.png",
@@ -35130,6 +35220,7 @@
                         ]
                     },
                     "旋律の一音目": {
+                        "requiresEnemyTarget": false,
                         "skillname": "旋律の一音目",
                         "cost": 0,
                         "img": "skillIcon/hina_dress.png",
@@ -35167,6 +35258,7 @@
                         ]
                     },
                     "旋律の二音目": {
+                        "requiresEnemyTarget": false,
                         "skillname": "旋律の二音目",
                         "cost": 0,
                         "img": "skillIcon/hina_dress.png",
@@ -35204,6 +35296,7 @@
                         ]
                     },
                     "終演の旋律": {
+                        "requiresEnemyTarget": false,
                         "skillname": "終演の旋律",
                         "cost": 0,
                         "img": "skillIcon/hina_dress.png",
@@ -35746,6 +35839,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "シャドウショット",
                         "cost": 5,
                         "hittime": 0.0,
@@ -37888,6 +37982,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "バーチャル・メイドショット",
                         "cost": 5,
                         "hittime": 0.0,
@@ -38137,6 +38232,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "水上安全、確保！",
                         "cost": 2,
                         "hittime": 0.866,
@@ -38390,6 +38486,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "弾道ミサイル砲撃",
                         "cost": 6,
                         "hittime": 0.0,
@@ -39343,6 +39440,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "集中突破",
                         "cost": 6,
                         "hittime": 0.0,
@@ -39688,6 +39786,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ミュージック、スタート！",
                         "cost": 7,
                         "hittime": 1.7,
@@ -39997,6 +40096,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "狙うは1等賞!",
                         "cost": 4,
                         "hittime": 0.0,
@@ -40263,6 +40363,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "う、うわああっ！？",
                         "cost": 6,
                         "hittime": 1.8,
@@ -40558,6 +40659,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "腿法：破蹴手榴弾",
                         "cost": 3,
                         "hittime": 1.533,
@@ -41990,6 +42092,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "本当ですか？",
                         "cost": 6,
                         "hittime": 0.0,
@@ -42238,6 +42341,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ペロロ様危機一髪！",
                         "cost": 2,
                         "hittime": 1.966,
@@ -42498,6 +42602,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "消灯後はお静かに",
                         "cost": 5,
                         "hittime": 1.3,
@@ -42539,6 +42644,7 @@
                         ]
                     },
                     "quiet": {
+                        "requiresEnemyTarget": true,
                         "skillname": "しっ、消灯します",
                         "cost": 3,
                         "img": "skillIcon/noa_pajama.png",
@@ -43345,6 +43451,7 @@
                         ]
                     },
                     "対戦状態": {
+                        "requiresEnemyTarget": true,
                         "skillname": "怪我しても知らねえからな",
                         "cost": 4,
                         "img": "skillIcon/neru_uni.png",
@@ -43959,6 +44066,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "最後の仕上げです！",
                         "cost": 3,
                         "hittime": 1.266,
@@ -44235,6 +44343,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ミレニアムの4番バッター！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -44509,6 +44618,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "目撃者排除",
                         "cost": 4,
                         "hittime": 0.0,
@@ -44539,6 +44649,7 @@
                         ]
                     },
                     "_1": {
+                        "requiresEnemyTarget": false,
                         "skillname": "目撃者排除",
                         "cost": 4,
                         "hittime": 0.0,
@@ -44569,6 +44680,7 @@
                         ]
                     },
                     "_2": {
+                        "requiresEnemyTarget": false,
                         "skillname": "目撃者排除",
                         "cost": 4,
                         "hittime": 0.0,
@@ -44599,6 +44711,7 @@
                         ]
                     },
                     "_3": {
+                        "requiresEnemyTarget": false,
                         "skillname": "目撃者排除",
                         "cost": 4,
                         "hittime": 0.0,
@@ -44962,6 +45075,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ブースターオン！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -45520,6 +45634,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "しゅ、修理に行かなきゃ……！",
                         "cost": 3,
                         "hittime": 0.7,
@@ -45786,6 +45901,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "桜花爛漫",
                         "cost": 4,
                         "hittime": 0.0,
@@ -46296,6 +46412,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "夏の海はでんじゃらす！ですの！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -46564,6 +46681,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "夏の海の射撃術",
                         "cost": 3,
                         "hittime": 0.0,
@@ -47137,6 +47255,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "必中のピアッシングショット",
                         "cost": 5,
                         "hittime": 0.0,
@@ -47417,10 +47536,12 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "静かなる決意",
                         "cost": 4,
                         "hittime": 3.8,
-                        "cooltime": 3.833,
+                        "cooltime": 4.033,
+                        "optionalCooltime": 3.8,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -47487,11 +47608,13 @@
                         ]
                     },
                     "星の軌跡-4": {
+                        "requiresEnemyTarget": true,
                         "skillname": "星の軌跡",
                         "cost": 4,
                         "img": "skillIcon/mika_swim.png",
                         "hittime": 0.0,
-                        "cooltime": 1.9,
+                        "cooltime": 4.033,
+                        "optionalCooltime": 3.8,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -47537,11 +47660,13 @@
                         ]
                     },
                     "星の軌跡-6": {
+                        "requiresEnemyTarget": true,
                         "skillname": "星の軌跡",
                         "cost": 6,
                         "img": "skillIcon/mika_swim.png",
                         "hittime": 0.0,
-                        "cooltime": 1.9,
+                        "cooltime": 4.033,
+                        "optionalCooltime": 3.8,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -47587,11 +47712,13 @@
                         ]
                     },
                     "星の軌跡-10": {
+                        "requiresEnemyTarget": true,
                         "skillname": "星の軌跡",
                         "cost": 10,
                         "img": "skillIcon/mika_swim.png",
                         "hittime": 0.0,
-                        "cooltime": 1.9,
+                        "cooltime": 4.033,
+                        "optionalCooltime": 3.8,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -47950,6 +48077,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "閃光のアルカナ",
                         "cost": 5,
                         "hittime": 0.0,
@@ -48772,6 +48900,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "弾丸のお届け",
                         "cost": 2,
                         "hittime": 1.834,
@@ -49321,6 +49450,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "それなら、やっぱり！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -49426,6 +49556,7 @@
                         ]
                     },
                     "AR": {
+                        "requiresEnemyTarget": true,
                         "skillname": "それなら、やっぱり！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -49531,6 +49662,7 @@
                         ]
                     },
                     "SR": {
+                        "requiresEnemyTarget": true,
                         "skillname": "それなら、やっぱり！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -50802,6 +50934,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "電脳の力",
                         "cost": 4,
                         "hittime": 0.0,
@@ -51070,10 +51203,12 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "覚醒：スーパーノヴァ",
                         "cost": 4,
                         "hittime": 0.0,
-                        "cooltime": 4.066,
+                        "cooltime": 8.0,
+                        "optionalCooltime": 4.066,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -51149,11 +51284,13 @@
                         ]
                     },
                     "光の剣-1": {
+                        "requiresEnemyTarget": true,
                         "skillname": "覚醒：スーパーノヴァ",
                         "cost": 4,
                         "img": "skillIcon/alice_battle_1.png",
                         "hittime": 0.0,
-                        "cooltime": 4.066,
+                        "cooltime": 8.0,
+                        "optionalCooltime": 4.066,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -51233,11 +51370,12 @@
                         ]
                     },
                     "光の剣-2": {
+                        "requiresEnemyTarget": true,
                         "skillname": "覚醒：スーパーノヴァ",
                         "cost": 4,
                         "img": "skillIcon/alice_battle_2.png",
                         "hittime": 0.0,
-                        "cooltime": 4.066,
+                        "cooltime": 8.0,
                         "effect": [
                             {
                                 "skill_attribute": "damage",
@@ -51605,6 +51743,7 @@
                         "effect": [
                             {
                                 "skill_attribute": "atk_field",
+                                "stationaryField": true,
                                 "skilltime": 25,
                                 "skill_tage": "all",
                                 "rate": [
@@ -51617,6 +51756,7 @@
                             },
                             {
                                 "skill_attribute": "sp_atk_field",
+                                "stationaryField": true,
                                 "skilltime": 25,
                                 "skill_tage": "all",
                                 "rate": [
@@ -52135,6 +52275,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "スペシャルウェポン：デュアルエネルギーピストル",
                         "cost": 3,
                         "hittime": 2.567,
@@ -52452,6 +52593,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "正当防衛ってやつ？",
                         "cost": 3,
                         "hittime": 2.067,
@@ -53985,6 +54127,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "この身を捧げて",
                         "cost": 4,
                         "hittime": 2.467,
@@ -54888,6 +55031,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "おうちに帰るまでが旅行ですよ",
                         "cost": 3,
                         "hittime": 0.0,
@@ -54948,6 +55092,7 @@
                         ]
                     },
                     "pleaseListen": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ちゃんと聞いてくださいね？",
                         "cost": 3,
                         "img": "skillIcon/syun_swim.png",
@@ -55261,6 +55406,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "抱っこしてください！",
                         "cost": 5,
                         "hittime": 1.767,
@@ -55288,6 +55434,7 @@
                         ]
                     },
                     "1st": {
+                        "requiresEnemyTarget": true,
                         "skillname": "抱っこしてください！",
                         "cost": 5,
                         "hittime": 1.767,
@@ -55315,6 +55462,7 @@
                         ]
                     },
                     "2nd": {
+                        "requiresEnemyTarget": true,
                         "skillname": "抱っこしてください！",
                         "cost": 5,
                         "hittime": 1.767,
@@ -55342,6 +55490,7 @@
                         ]
                     },
                     "3rd": {
+                        "requiresEnemyTarget": true,
                         "skillname": "抱っこしてください！",
                         "cost": 5,
                         "hittime": 1.767,
@@ -55725,6 +55874,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "遥かなる水平線を目指して！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -56345,6 +56495,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "フロイラインのスーツケース",
                         "cost": 4,
                         "hittime": 2.667,
@@ -57320,6 +57471,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "見てください！",
                         "cost": 6,
                         "hittime": 2.5,
@@ -57348,6 +57500,7 @@
                         ]
                     },
                     "medal": {
+                        "requiresEnemyTarget": true,
                         "skillname": "見てください！",
                         "cost": 6,
                         "hittime": 2.5,
@@ -57654,6 +57807,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ラブ・アンド・ピース！",
                         "cost": 3,
                         "hittime": 0.533,
@@ -57964,6 +58118,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "クルセイダーちゃん、行きますよ！",
                         "cost": 5,
                         "hittime": 3.567,
@@ -58233,6 +58388,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "感覚の芸術",
                         "cost": 4,
                         "hittime": 0.933,
@@ -58575,6 +58731,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "これでとどめよ！",
                         "cost": 4,
                         "hittime": 0,
@@ -58837,6 +58994,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "勿体ないけど……えぇいっ！",
                         "cost": 5,
                         "hittime": 0.966,
@@ -60717,6 +60875,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ターゲット、排除する",
                         "cost": 4,
                         "hittime": 0.0,
@@ -61236,6 +61395,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "支援射撃、開始！",
                         "cost": 4,
                         "hittime": 3.733,
@@ -61562,6 +61722,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ぼく様の傑作なのだ！",
                         "cost": 6,
                         "hittime": 2.7,
@@ -61827,6 +61988,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ぼく様からのプレゼントなのだ！",
                         "cost": 5,
                         "hittime": 3.367,
@@ -62872,6 +63034,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ジュリのクッキングタイム！",
                         "cost": 3,
                         "hittime": 0.0,
@@ -63341,6 +63504,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "バイトの邪魔よ！",
                         "cost": 3,
                         "hittime": 3.934,
@@ -64395,6 +64559,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "オーバーライド",
                         "cost": 3,
                         "hittime": 6.934,
@@ -65623,6 +65788,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "EMPドローン展開",
                         "cost": 4,
                         "hittime": 2,
@@ -65898,6 +66064,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "これは高確率で痛いよ",
                         "cost": 4,
                         "hittime": 0.0,
@@ -66627,6 +66794,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "い、今支援します！",
                         "cost": 3,
                         "hittime": 3.3,
@@ -67144,6 +67312,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "正義の一撃",
                         "cost": 3,
                         "hittime": 2.467,
@@ -67432,6 +67601,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "正義の洗礼",
                         "cost": 4,
                         "hittime": 1.8,
@@ -68221,6 +68391,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "だ、誰が慌ててるって！？",
                         "cost": 4,
                         "hittime": 1.467,
@@ -68515,6 +68686,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "鋼鉄の雨",
                         "cost": 4,
                         "hittime": 4.167,
@@ -68846,6 +69018,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "丁寧に準備します",
                         "cost": 3,
                         "hittime": 0.0,
@@ -69861,6 +70034,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "公安局長の手腕",
                         "cost": 3,
                         "hittime": 3.234,
@@ -70128,6 +70302,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "Time On Target",
                         "cost": 3,
                         "hittime": 1.033,
@@ -70391,6 +70566,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "誰が許可しましたか……？",
                         "cost": 4,
                         "hittime": 2.467,
@@ -70647,6 +70823,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "潜入スタート！",
                         "cost": 5,
                         "hittime": 0.0,
@@ -70895,6 +71072,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "奮い立て！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -71139,6 +71317,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "カモメの襲撃",
                         "cost": 5,
                         "hittime": 0.0,
@@ -71380,6 +71559,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "大物だ",
                         "cost": 3,
                         "hittime": 1.7,
@@ -71638,6 +71818,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "楽しい水遊び",
                         "cost": 6,
                         "hittime": 0.0,
@@ -72668,6 +72849,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "フルスイング",
                         "cost": 3,
                         "hittime": 0.0,
@@ -73137,6 +73319,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "ま、間違えたあ！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -73712,6 +73895,7 @@
                         "effect": [
                             {
                                 "skill_attribute": "atk_field",
+                                "stationaryField": true,
                                 "skill_tage": "all",
                                 "skilltime": 45,
                                 "rate": [
@@ -73949,6 +74133,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "怒りの波",
                         "cost": 6,
                         "hittime": 0.0,
@@ -74184,6 +74369,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "頭冷やそっか",
                         "cost": 4,
                         "hittime": 0.0,
@@ -75393,6 +75579,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "つよくな～るつよくな～る",
                         "cost": 3,
                         "hittime": 0.0,
@@ -75656,6 +75843,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "緊急対応",
                         "cost": 7,
                         "hittime": 0.0,
@@ -76219,6 +76407,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "あとちょっと……！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -76692,6 +76881,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "キャッチ・アンド・ピッチ",
                         "cost": 3,
                         "hittime": 2.4,
@@ -76935,6 +77125,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "お仕事モードデス！",
                         "cost": 6,
                         "hittime": 0.0,
@@ -77193,6 +77384,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "なぁんにも、してませんよ？",
                         "cost": 4,
                         "hittime": 1.934,
@@ -77737,6 +77929,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "隠されし爪",
                         "cost": 2,
                         "hittime": 2.3,
@@ -79086,6 +79279,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": false,
                         "skillname": "虚しくないもの",
                         "cost": 6,
                         "hittime": 0.0,
@@ -80868,6 +81062,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "爆燃のメヌエット",
                         "cost": 6,
                         "hittime": 0.0,
@@ -81120,6 +81315,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "楽しく遊びましょ！",
                         "cost": 4,
                         "hittime": 0.0,
@@ -81817,6 +82013,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "ビート・ザ・ドリルビート",
                         "cost": 3,
                         "hittime": 0.767,
@@ -82610,6 +82807,7 @@
             "skill": {
                 "EX": {
                     "default": {
+                        "requiresEnemyTarget": true,
                         "skillname": "IPoACスプーフィング",
                         "cost": 5,
                         "hittime": 1.667,
