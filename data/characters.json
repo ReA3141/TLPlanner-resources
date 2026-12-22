@@ -47564,17 +47564,6 @@
                                 ]
                             },
                             {
-                                "skill_attribute": "costChange",
-                                "skilltime": 30,
-                                "rate": [
-                                    4,
-                                    4,
-                                    4,
-                                    4,
-                                    4
-                                ]
-                            },
-                            {
                                 "skill_attribute": "formChange",
                                 "skill_tage": "own",
                                 "dps": {
@@ -47637,17 +47626,6 @@
                                 ]
                             },
                             {
-                                "skill_attribute": "costChange",
-                                "skilltime": 30,
-                                "rate": [
-                                    6,
-                                    6,
-                                    6,
-                                    6,
-                                    6
-                                ]
-                            },
-                            {
                                 "skill_attribute": "optionalCost",
                                 "rate": [
                                     0,
@@ -47689,17 +47667,6 @@
                                 ]
                             },
                             {
-                                "skill_attribute": "costChange",
-                                "skilltime": 30,
-                                "rate": [
-                                    10,
-                                    10,
-                                    10,
-                                    10,
-                                    10
-                                ]
-                            },
-                            {
                                 "skill_attribute": "optionalCost",
                                 "rate": [
                                     0,
@@ -47738,17 +47705,6 @@
                                     1199,
                                     1322,
                                     1571
-                                ]
-                            },
-                            {
-                                "skill_attribute": "costChange",
-                                "skilltime": 30,
-                                "rate": [
-                                    2,
-                                    2,
-                                    2,
-                                    2,
-                                    2
                                 ]
                             },
                             {
