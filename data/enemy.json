@@ -2409,8 +2409,8 @@
                     "cri_damage_regist": 75,
                     "Lv": 90,
                     "damage_regist": 60,
-                    "GGauge": 99999999,
-                    "GTime": 5,
+                    "GGauge": 2000000000,
+                    "GTime": 5.067,
                     "skill": {
                         "skill_0": {
                             "skillname": "ダマススの招請",
