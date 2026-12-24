@@ -58858,6 +58858,308 @@
                     }
                 }
             }
+        },
+        {
+            "id": "st0195",
+            "name": "イクミ",
+            "img": "standing/イクミ.png",
+            "icon": "face/イクミ.png",
+            "atk_attribute": "振動",
+            "def_attribute": "特殊装甲",
+            "status": {
+                "atk": 205,
+                "heal": 1692,
+                "hit": 102,
+                "avoid": 233,
+                "cri": 205,
+                "cri_damage": 200,
+                "penetrate": 0,
+                "balance": 1356,
+                "urban": "B",
+                "outdoor": "D",
+                "indoor": "S",
+                "range": 350,
+                "block": false,
+                "weapon_type": "SMG"
+            },
+            "dps": {
+                "hit": 32,
+                "hits": 4,
+                "delay": 82,
+                "reload": 75,
+                "beforeTime": 163
+            },
+            "limit": {
+                "atk": [
+                    4,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    4,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3,
+                    3
+                ],
+                "heal": [
+                    8,
+                    8,
+                    8,
+                    9,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8,
+                    9,
+                    8,
+                    8,
+                    8,
+                    8,
+                    8
+                ]
+            },
+            "weapon": [
+                {
+                    "wep1": "shoes",
+                    "wep2": "bag",
+                    "wep3": "talisman",
+                    "unique_wep": [
+                        {
+                            "atk": 269,
+                            "heal": 0
+                        }
+                    ]
+                }
+            ],
+            "bond": [
+                {
+                    "atk": [
+                        0,
+                        0,
+                        4,
+                        5,
+                        1,
+                        1,
+                        2
+                    ],
+                    "heal": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            ],
+            "school": "TR",
+            "battleClass": "tank",
+            "class": "イクミ",
+            "skill": {
+                "EX": {
+                    "default": {
+                        "skillname": "いかがでしょうかぁ？",
+                        "cost": 4,
+                        "hittime": 1,
+                        "cooltime": 2.9,
+                        "effect": [
+                            {
+                                "skill_attribute": "penetrate",
+                                "skill_tage": "own",
+                                "skilltime": 42,
+                                "rate": [
+                                    527,
+                                    606,
+                                    764,
+                                    843,
+                                    1001
+                                ]
+                            },
+                            {
+                                "skill_attribute": "baseUp",
+                                "skill_tage": "own",
+                                "skilltime": 42,
+                                "rate": [
+                                    27.8,
+                                    32,
+                                    40.3,
+                                    44.5,
+                                    52.8
+                                ]
+                            },
+                            {
+                                "skill_attribute": "atk_speed",
+                                "skill_tage": "own",
+                                "skilltime": 42,
+                                "rate": [
+                                    33.8,
+                                    38.9,
+                                    49.1,
+                                    54.2,
+                                    64.3
+                                ]
+                            },
+                            {
+                                "skill_attribute": "causeOfNS"
+                            }
+                        ]
+                    }
+                },
+                "NS": {
+                    "default": {
+                        "skillname": "ニコライさん、お願いします♪",
+                        "hittime": 2.1,
+                        "effect": [
+                            {
+                                "skill_attribute": "rock_on",
+                                "skill_tage": "enemy",
+                                "skilltime": 35
+                            },
+                            {
+                                "skill_attribute": "sp_weak",
+                                "skill_tage": "enemy",
+                                "allow": "弾力装甲",
+                                "skilltime": 35,
+                                "rate": [
+                                    6.1,
+                                    6.4,
+                                    6.7,
+                                    8,
+                                    8.3,
+                                    8.6,
+                                    9.8,
+                                    10.1,
+                                    10.4,
+                                    11.7
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "NS+": {
+                    "default": {
+                        "skillname": ""
+                    }
+                },
+                "PS": [
+                    {
+                        "skill_attribute": "my_def",
+                        "rate": [
+                            14,
+                            14.7,
+                            15.4,
+                            18.2,
+                            18.9,
+                            19.6,
+                            22.4,
+                            23.1,
+                            23.8,
+                            26.6
+                        ]
+                    }
+                ],
+                "PS+": [
+                    {
+                        "skill_attribute": "debaffUp",
+                        "rate": [
+                            1000,
+                            1050,
+                            1100,
+                            1300,
+                            1350,
+                            1400,
+                            1600,
+                            1650,
+                            1700,
+                            1900
+                        ]
+                    }
+                ],
+                "SS": {
+                    "default": {
+                        "skillname": "弾は暴力の種、ですよぉ",
+                        "hittime": 0.033,
+                        "autoTrigger": [
+                            {
+                                "on": "hit",
+                                "source": "any",
+                                "probability": 0.5,
+                                "coolTime": 10
+                            }
+                        ],
+                        "effect": [
+                            {
+                                "skill_attribute": "def",
+                                "skill_tage": "enemy",
+                                "skilltime": 19,
+                                "rate": [
+                                    4.6,
+                                    4.8,
+                                    5.1,
+                                    6,
+                                    6.2,
+                                    6.5,
+                                    7.4,
+                                    7.6,
+                                    7.8,
+                                    8.8
+                                ]
+                            }
+                        ]
+                    },
+                    "superBig": {
+                        "skillname": "弾は暴力の種、ですよぉ",
+                        "hittime": 0.033,
+                        "effect": [
+                            {
+                                "skill_attribute": "def",
+                                "skill_tage": "enemy",
+                                "skilltime": 19,
+                                "rate": [
+                                    13.8,
+                                    14.5,
+                                    15.2,
+                                    18,
+                                    18.7,
+                                    19.4,
+                                    22.2,
+                                    22.9,
+                                    23.6,
+                                    26.3
+                                ]
+                            }
+                        ]
+                    }
+                }
+            }
         }
     ],
     "specials": [
@@ -83158,6 +83460,264 @@
                             {
                                 "skill_attribute": "atk",
                                 "skill_tage": "all",
+                                "rate": [
+                                    9.1,
+                                    9.5,
+                                    10,
+                                    11.8,
+                                    12.3,
+                                    12.7,
+                                    14.5,
+                                    15,
+                                    15.5,
+                                    17.3
+                                ]
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "id": "sp0093",
+            "name": "マミ",
+            "img": "standing/マミ.png",
+            "icon": "face/マミ.png",
+            "atk_attribute": "振動",
+            "def_attribute": "重装甲",
+            "status": {
+                "atk": 409,
+                "heal": 2039,
+                "hit": 525,
+                "avoid": 184,
+                "cri": 269,
+                "cri_damage": 200,
+                "penetrate": 0,
+                "balance": 1481,
+                "urban": "B",
+                "outdoor": "S",
+                "indoor": "D",
+                "weapon_type": "MG"
+            },
+            "limit": {
+                "atk": [
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    7,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    7,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6,
+                    6
+                ],
+                "heal": [
+                    10,
+                    9,
+                    10,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10,
+                    10,
+                    9,
+                    10,
+                    10
+                ]
+            },
+            "weapon": [
+                {
+                    "wep1": "hat",
+                    "wep2": "hairpin",
+                    "wep3": "watch",
+                    "unique_wep": [
+                        {
+                            "atk": 535,
+                            "heal": 741
+                        }
+                    ]
+                }
+            ],
+            "bond": [
+                {
+                    "atk": [
+                        3,
+                        5,
+                        7,
+                        8,
+                        2,
+                        3,
+                        5
+                    ],
+                    "heal": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            ],
+            "school": "TR",
+            "battleClass": "attacker",
+            "class": "マミ",
+            "skill": {
+                "EX": {
+                    "default": {
+                        "requiresEnemyTarget": true,
+                        "skillname": "は、やんの？",
+                        "cost": 6,
+                        "hittime": 0.8,
+                        "cooltime": 5.767,
+                        "effect": [
+                            {
+                                "skill_attribute": "damage",
+                                "skill_pattern": "one",
+                                "skill_tage": "enemy",
+                                "hitAmount": [
+                                    0.8,
+                                    0.933,
+                                    1.1,
+                                    1.233,
+                                    1.367,
+                                    1.533,
+                                    1.667,
+                                    1.833,
+                                    1.967,
+                                    2.133,
+                                    2.267,
+                                    2.433,
+                                    2.567,
+                                    2.733,
+                                    2.867,
+                                    3.033,
+                                    3.167,
+                                    3.333,
+                                    3.467,
+                                    3.633,
+                                    3.767,
+                                    3.933,
+                                    4.067,
+                                    4.233,
+                                    4.367,
+                                    4.5,
+                                    4.733,
+                                    4.867
+                                ],
+                                "rate": [
+                                    1867,
+                                    2147,
+                                    2707,
+                                    2987,
+                                    3547
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "NS": {
+                    "default": {
+                        "skillname": "ちゃんと掃除しなよ",
+                        "cycleForSec": 35,
+                        "hittime": 1,
+                        "effect": [
+                            {
+                                "skill_attribute": "atk",
+                                "skill_tage": "SP",
+                                "skilltime": 30,
+                                "rate": [
+                                    15.2,
+                                    16,
+                                    16.8,
+                                    19.8,
+                                    20.6,
+                                    21.4,
+                                    24.4,
+                                    25.2,
+                                    26,
+                                    29
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "NS+": {
+                    "default": {
+                        "skillname": ""
+                    }
+                },
+                "PS": [
+                    {
+                        "skill_attribute": "atk",
+                        "rate": [
+                            14,
+                            14.7,
+                            15.4,
+                            18.2,
+                            18.9,
+                            19.6,
+                            22.4,
+                            23.1,
+                            23.8,
+                            26.6
+                        ]
+                    }
+                ],
+                "PS+": [
+                    {
+                        "skill_attribute": "cri_damage",
+                        "rate": [
+                            2000,
+                            2100,
+                            2200,
+                            2600,
+                            2700,
+                            2800,
+                            3200,
+                            3300,
+                            3400,
+                            3800
+                        ]
+                    }
+                ],
+                "SS": {
+                    "default": {
+                        "skillname": "ムダ遣い厳禁",
+                        "effect": [
+                            {
+                                "skill_attribute": "cri_damage",
                                 "rate": [
                                     9.1,
                                     9.5,
