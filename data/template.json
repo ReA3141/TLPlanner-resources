@@ -7,6 +7,10 @@
         "atk_attribute": "",
         "def_attribute": "",
         "status": {
+            "hp": 0,
+            "hp100": 0,
+            "def": 0,
+            "def100": 0,
             "atk": 0,
             "heal": 0,
             "hit": 0,
@@ -37,6 +41,7 @@
             "beforeTime": 0
         },
         "limit": {
+            "hp": [],
             "atk": [],
             "heal": []
         },
@@ -47,6 +52,10 @@
                 "wep3": "",
                 "unique_wep": [
                     {
+                        "hp": 0,
+                        "hp40": 0,
+                        "hp50": 0,
+                        "hp60": 0,
                         "atk": 0,
                         "heal": 0
                     }
@@ -55,6 +64,8 @@
         ],
         "bond": [
             {
+                "hp": [],
+                "def": [],
                 "atk": [],
                 "heal": [
                     0,
